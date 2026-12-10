@@ -41,6 +41,7 @@ Broader and more exploratory than a thesis. Market commentary, or one idea taken
 | October 18, 2026 | [The Compute Question, Part 1: Chinese AI models are cheaper. But what does "cheaper" mean?](https://veritas-research.github.io/investment-research/research-notes/the-compute-question/part-1/) | Concept exploration | Interactive page |
 | October 25, 2026 | [The Compute Question, Part 2: how much compute do we have, and are we building too much or not enough?](https://veritas-research.github.io/investment-research/research-notes/the-compute-question/part-2/) | Concept exploration | Interactive page |
 | November 21, 2026 | [NVIDIA at $125: Is the business still solid, and is the stock undervalued?](https://veritas-research.github.io/investment-research/research-notes/nvidia-at-125/) | Market note | Interactive page |
+| December 9, 2026 | [NVIDIA After the 10-Q: What the filing changed, and what a smaller NVIDIA is worth](https://veritas-research.github.io/investment-research/research-notes/nvidia-after-the-10q/) | Market note, follow up | Interactive page |
 
 EROI is Energy Return on Investment.
 
