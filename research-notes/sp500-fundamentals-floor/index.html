@@ -1,0 +1,428 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta property="og:title" content="Is There a Floor? What the S&amp;P 500 Is Worth After a 10% Drop">
+<meta property="og:description" content="The S&amp;P 500 fell 2.9% in a day and sits about 10% below its high. A Veritas Research note that checks lenders, prices and profits, then runs Professor Damodaran's own model to see where fair value is.">
+<meta property="og:type" content="article">
+<title>Is There a Floor? What the S&amp;P 500 Is Worth After a 10% Drop</title>
+<meta name="description" content="The S&amp;P 500 fell 2.9% in a day and sits about 10% below its high. A Veritas Research note that checks lenders, prices and profits, then runs Professor Damodaran's own model to see where fair value is.">
+<script>try{var s=localStorage.getItem("vr-theme");if(s==="dark"||s==="light")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: Veritas Research Direction B (one 1120px column, data desk), for a whole market note: one blue accent on black. No index provider logo or wordmark. */
+:root{
+  --bg:#0A0A0A;--panel:#151515;--ink:#F2F2F2;--ink2:#CFCFCF;--mute:#9B9B9B;--line:#2B2B2B;--soft:#1E1E1E;
+  --g:#5BC0FF;--gFill:#3BA7F0;--gT:#0E2536;--blue:#C2A6FF;--blueT:#2A2140;--amber:#E8B33A;--amberT:#33290F;--red:#FF7A6B;--redT:#3A1A16;
+  --display:"Schibsted Grotesk","Trebuchet MS",sans-serif;--body:"Atkinson Hyperlegible",Verdana,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark}
+:root[data-theme="light"]{--bg:#F7F7F7;--panel:#FFFFFF;--ink:#1A1A1A;--ink2:#3A3A3A;--mute:#626262;--line:#DADADA;--soft:#EFEFEF;
+  --g:#0B67A8;--gFill:#3BA7F0;--gT:#E3F1FB;--blue:#5B3DB8;--blueT:#EEE8FB;--amber:#8A5A00;--amberT:#FBF0D6;--red:#B3261E;--redT:#FCE8E6;color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.62 var(--body);font-variant-numeric:tabular-nums}
+a{color:var(--ink);text-decoration-color:var(--mute);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--g)}
+:focus-visible{outline:2px solid var(--g);outline-offset:3px;border-radius:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.stripe{height:4px;background:var(--gFill)}
+.topbar{border-bottom:1px solid var(--line);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.tb-in{max-width:1120px;margin:0 auto;padding-block:12px;display:flex;justify-content:space-between;align-items:center;gap:10px 16px;flex-wrap:wrap}
+.brand{font:800 17px var(--display);letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+.tb-r{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.series{text-decoration:none;font:500 13px var(--display);padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink2);background:var(--panel)}
+.switch{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 4px;background:transparent;border:0;cursor:pointer;color:var(--ink2);font:500 13px var(--display)}
+.switch .trk{position:relative;display:inline-block;width:40px;height:24px;border-radius:999px;background:var(--soft);border:1px solid var(--line)}
+.switch .knob{position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:var(--mute);transition:left .15s}
+.switch[aria-checked="true"] .trk{background:var(--gFill)}
+.switch[aria-checked="true"] .knob{left:18px;background:var(--panel)}
+.wrap{max-width:1120px;margin:0 auto;padding-block:64px 96px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:64px}
+@media (min-width:900px){.wrap{padding-left:max(40px,env(safe-area-inset-left,0px));padding-right:max(40px,env(safe-area-inset-right,0px))}}
+.hero{display:flex;flex-direction:column;gap:20px}
+.byline{font:500 14px var(--display);color:var(--mute);display:flex;gap:8px 14px;flex-wrap:wrap;align-items:center}
+.byline .dot{width:10px;height:10px;border-radius:2px;background:var(--gFill);display:inline-block}
+h1{font:800 clamp(34px,5.4vw,60px)/1.04 var(--display);letter-spacing:-.025em;margin:0;text-wrap:balance;max-width:22ch}
+.meta{font-size:15px;color:var(--mute);margin:0;max-width:80ch}
+.meta strong{color:var(--ink2)}
+.disc{padding:16px 20px;background:var(--soft);border-radius:10px;font-size:14px;color:var(--mute);max-width:80ch;margin:0}
+.sec{display:flex;flex-direction:column;gap:18px;min-width:0;scroll-margin-top:16px}
+.sec>p,.sec>ul,.sec>ol{max-width:72ch}
+h2.part{font:700 clamp(26px,3.2vw,34px)/1.15 var(--display);letter-spacing:-.015em;margin:0;text-wrap:balance;display:flex;flex-direction:column;gap:6px;padding-top:18px;border-top:1px solid var(--line)}
+h2.part .pn{font:600 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--g)}
+h3{font:700 21px/1.25 var(--display);letter-spacing:-.01em;margin:14px 0 0;text-wrap:balance;scroll-margin-top:16px}
+p{margin:0;color:var(--ink2)}
+p strong,li strong,td strong{color:var(--ink)}
+.orient{font:500 19px/1.45 var(--display);color:var(--ink);font-style:italic}
+ul,ol{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:10px;color:var(--ink2)}
+li{padding-left:2px}
+li::marker{color:var(--g)}
+ul.sum{list-style:none;padding:0;gap:0;border:1px solid var(--line);border-left:4px solid var(--gFill);border-radius:12px;background:var(--panel);max-width:none}
+ul.sum li{padding:16px 20px;border-top:1px solid var(--line)}
+ul.sum li:first-child{border-top:0}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5}
+.tw table{min-width:560px}
+th{text-align:left;font:700 12px var(--display);letter-spacing:.05em;text-transform:uppercase;color:var(--mute);background:var(--soft);padding:11px 16px;vertical-align:bottom}
+td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top;color:var(--ink2)}
+td:first-child{color:var(--ink)}
+td.heat{font-family:var(--mono);color:var(--ink);background:color-mix(in oklab,var(--gFill) calc(var(--a)*55% + 4%),var(--panel));border-left:2px solid var(--panel);cursor:default}
+.lab{display:inline-block;font:600 11px/1.6 var(--mono);letter-spacing:.03em;padding:0 6px;border-radius:4px;white-space:nowrap;vertical-align:1px}
+.lab.v{background:var(--gT);color:var(--g)}.lab.r{background:var(--blueT);color:var(--blue)}.lab.s{background:var(--amberT);color:var(--amber)}.lab.e{background:var(--soft);color:var(--ink2);box-shadow:inset 0 0 0 1px var(--line)}.lab.mj{background:transparent;color:var(--ink2);box-shadow:inset 0 0 0 1px var(--ink2)}.lab.op{background:var(--redT);color:var(--red)}
+a.cite{font:600 12px var(--mono);text-decoration:none;color:var(--g);padding:0 1px;white-space:nowrap}
+a.cite:hover{text-decoration:underline}
+.fig{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.fig .ft{font:700 16px var(--display);color:var(--ink)}
+.fig .fs{font-size:13px;color:var(--mute)}
+.fig svg{display:block;width:100%;height:auto;overflow:visible}
+.fig svg text{font-family:var(--mono)}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font:13px/1.4 var(--body);padding:6px 10px;border-radius:6px;z-index:20;opacity:0;transition:opacity .1s;max-width:280px}
+/* calculator */
+.calc .presets{display:flex;flex-wrap:wrap;gap:8px}
+.calc .presets button{min-height:40px;padding:8px 16px;border-radius:999px;font:600 14px var(--display);cursor:pointer;background:var(--panel);color:var(--ink);border:1px solid var(--line)}
+.calc .presets button.on{background:var(--gFill);color:#0A0A0A;border-color:var(--gFill)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px}
+.ctrls{display:flex;flex-direction:column;gap:2px}
+.ctrl label{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--mute)}
+.ctrl label b{color:var(--ink);font-family:var(--mono);font-weight:600}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:3px;margin:12px 0 14px;cursor:pointer;background:var(--line)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:22px;height:22px;border-radius:50%;background:var(--panel);border:3px solid var(--gFill)}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--panel);border:3px solid var(--gFill)}
+.outs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-content:start}
+.o{padding:14px 16px;border-radius:10px;background:var(--soft);display:flex;flex-direction:column;gap:2px;min-width:0}
+.o span{font-size:12px;color:var(--mute)}
+.o b{font:800 30px/1.1 var(--display);letter-spacing:-.02em;color:var(--ink)}
+.o.hi b{color:var(--g)}
+.verdict{font-size:15px;color:var(--ink2);grid-column:1/-1}
+/* sources */
+.srcbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.srcbar input[type=search]{flex:1 1 260px;min-width:0;font:15px var(--body);padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chips button{font:600 12px var(--mono);padding:7px 11px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--mute);cursor:pointer;min-height:34px}
+.chips button[aria-pressed="true"]{background:var(--gFill);border-color:var(--gFill);color:#0A0A0A}
+#srcList{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;background:var(--panel);overflow:hidden;max-height:680px;overflow-y:auto}
+.srow{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;padding:14px 18px;border-top:1px solid var(--line)}
+.srow:first-child{border-top:0}
+.srow .sn{font:600 14px var(--mono);color:var(--g)}
+.srow .st{font-size:15px;color:var(--ink);overflow-wrap:anywhere}
+.srow .sl{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:4px;font-size:14px}
+.srow .sm{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:6px;font:12px var(--mono);color:var(--mute);align-items:center}
+.srow .sm a.sec{font-family:var(--body);font-size:12px;padding:1px 8px;border-radius:999px;background:var(--soft);text-decoration:none;color:var(--ink2)}
+.srow.hl{animation:hl 2.2s ease-out}
+@keyframes hl{0%{background:var(--gT)}100%{background:transparent}}
+.count{font:12px var(--mono);color:var(--mute)}
+footer{border-top:1px solid var(--line);padding-top:18px;font-size:13px;color:var(--mute);display:flex;flex-direction:column;gap:4px}
+@media (max-width:860px){.cgrid{grid-template-columns:1fr}}
+@media (max-width:560px){body{font-size:17px}.wrap{padding-block:36px 64px;gap:48px}.srow{grid-template-columns:40px minmax(0,1fr);padding:12px 14px}.fig{padding:16px}.o b{font-size:24px}}
+
+/* ladder figure */
+.ladder{display:flex;flex-direction:column;gap:10px}
+.lrow{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,2fr) 64px;gap:6px 14px;align-items:center;font-size:14px}
+.lrow .ll{color:var(--ink2)}
+.lrow .ll b{color:var(--ink);font-weight:700}
+.lrow .lb{height:14px;border-radius:3px;background:var(--soft);position:relative;overflow:hidden}
+.lrow .lb i{position:absolute;left:0;top:0;bottom:0;background:var(--gFill);opacity:.55;border-radius:3px}
+.lrow.now .lb i{opacity:1}
+.lrow .lv{font:600 14px var(--mono);color:var(--ink);text-align:right}
+.lrow .lp{grid-column:1/-1;font:12px var(--mono);color:var(--mute);margin-top:-4px}
+@media (max-width:560px){.lrow{grid-template-columns:minmax(0,1fr) 64px}.lrow .lb{grid-column:1/-1;order:3}.lrow .lp{order:4}}
+</style>
+</head><body>
+<div class="stripe" aria-hidden="true"></div>
+<div class="topbar"><div class="tb-in">
+  <a class="brand" href="https://veritas-research.github.io/investment-research/">Veritas Research</a>
+  <span class="tb-r"><a class="series" href="https://veritas-research.github.io/investment-research/research-notes/">Research notes</a>
+  <button class="switch" id="themeSw" role="switch" aria-checked="true" type="button"><span class="trk"><span class="knob"></span></span>Dark mode</button></span>
+</div></div>
+
+<main class="wrap">
+<header class="hero">
+  <div class="byline"><span class="dot" aria-hidden="true"></span>Veritas Research · Mark A · December 10, 2026</div>
+  <h1>Is There a Floor? What the S&amp;P 500 Is Worth After a 10% Drop</h1>
+  <p class="meta"><strong>Series:</strong> Research notes (concepts I explore). Not a position piece. This one is about the whole market, not a single stock.<br><strong>Prices:</strong> the S&amp;P 500 closed at 7,046.57 on December 10, 2026, down 2.9% on the day and 9.9% below its all time high.</p>
+  <p class="disc">The views and analysis here are my own and have nothing to do with my employer. This is research, not investment advice. I own broad market index funds, so I'm not neutral on the answer. Several numbers below are my own arithmetic, and I label them as estimates. Treat them as ranges in the right ballpark, not forecasts to the decimal.</p>
+</header>
+
+<section class="sec" id="take-away-in-two-minutes"><h2 class="part">Take away: in two minutes</h2>
+<ul class="sum">
+<li><strong>What happened:</strong> the S&amp;P 500 dropped 2.9% on December 10 and is back to 9.9% below its all time high. Inflation came in at 3.7%, the Fed raised rates the day before, and an AI data center builder paused construction while it sorts out its financing (<span class="lab v">Verified</span>).</li>
+<li><strong>What I believed going in:</strong> the selloff is sentiment, not fundamentals, so fundamentals put a floor under the market (<span class="lab mj">My judgment</span>). I tried to prove myself wrong.</li>
+<li><strong>Where I was right:</strong> profits are strong and analysts are still raising estimates. The market trades at about 16.7 times next year's profits, right next to its 25 year average of 16.4 (<span class="lab e">Estimate</span>). And this isn't 2008, the banking system isn't what's breaking.</li>
+<li><strong>Where I was too clean:</strong> "sentiment, not fundamentals" doesn't hold up. Lenders pulling back from AI projects and the Fed raising rates are fundamentals, and they're what moved the market this week.</li>
+<li><strong>Fair value today: about 6,860.</strong> That's the number in Professor Aswath Damodaran's own December spreadsheet, using the average premium investors have asked for since 1960. The close of 7,047 is 2.7% above it (<span class="lab v">Verified</span> for his number, <span class="lab e">Estimate</span> for the gap).</li>
+<li><strong>Where the floor could move: about 5,700 to 5,900.</strong> This is if investors go back to asking for the premium they asked for over the last decade, or if profit growth comes in at its last decade pace instead of what analysts expect (<span class="lab e">Estimate</span>).</li>
+<li><strong>Is there a floor?</strong> Yes, but it's a range and not a line, and we're standing a little above it. We're close to fair value. We aren't below it.</li>
+</ul>
+</section>
+
+<section class="sec" id="the-type-of-evidence-on-this-page"><h2 class="part">The type of evidence on this page</h2>
+<div class="tw"><table><thead><tr><th>Label</th><th>What it means</th><th>How much weight to put on it</th></tr></thead><tbody>
+<tr><td>Verified</td><td>The original release, dataset or spreadsheet was opened and checked</td><td>Full weight</td></tr>
+<tr><td>Reported</td><td>A named outlet reported it, or a person said it on the record, but I couldn't see the underlying document</td><td>Take it seriously, with a grain of salt</td></tr>
+<tr><td>Secondhand</td><td>Found only through summaries, transcripts or aggregators</td><td>Low weight</td></tr>
+<tr><td>Estimate</td><td>An analyst model, or my own arithmetic</td><td>A range, not a fact</td></tr>
+<tr><td>Opinion</td><td>Someone said it without showing a source</td><td>Context only</td></tr>
+<tr><td>My judgment</td><td>My own call, from experience, where no filing or source gives the answer</td><td>Weigh it against your own view</td></tr>
+</tbody></table></div>
+<p>Wire stories from the Associated Press, Reuters and Bloomberg count as Verified here when I opened the story itself and it's reporting an event, like a closing price or a rate decision. Anything they attribute to unnamed people is Reported.</p>
+</section>
+
+<section class="sec" id="part-1-what-happened"><h2 class="part"><span class="pn">Part 1</span>What happened, and what I mean by a floor</h2>
+<p>Going into this week the market was already nervous. The S&amp;P 500 fell into a 10% correction on November 20, in a stretch where investors were taking profits in AI related companies (<span class="lab v">Verified</span>) <a class="cite" href="#src-19" data-n="19">[19]</a>. On December 9 the Fed raised its key rate a quarter point, to about 4.1%, in a unanimous vote, and officials pencilled in a rate of 4.6% by the end of 2027, which means at least two more hikes (<span class="lab v">Verified</span>) <a class="cite" href="#src-3" data-n="3">[3]</a>. The market shrugged that off on the day. Then on December 10 it didn't. Here's what we found when we went through it.</p>
+<h3 id="the-day-itself">The day itself</h3>
+<div class="tw"><table><thead><tr><th></th><th>December 10, 2026</th><th>Label</th></tr></thead><tbody>
+<tr><td>S&amp;P 500 close</td><td>7,046.57, down 211.50 points or 2.9%</td><td>Verified <a class="cite" href="#src-1" data-n="1">[1]</a> <a class="cite" href="#src-2" data-n="2">[2]</a></td></tr>
+<tr><td>Distance from the all time high</td><td>9.9% below</td><td>Verified <a class="cite" href="#src-1" data-n="1">[1]</a></td></tr>
+<tr><td>For the week so far, and for 2026</td><td>Down 3.4% on the week, still up 2.9% on the year</td><td>Verified <a class="cite" href="#src-2" data-n="2">[2]</a></td></tr>
+<tr><td>How broad it was</td><td>Nearly 95% of the stocks in the index fell</td><td>Verified <a class="cite" href="#src-1" data-n="1">[1]</a></td></tr>
+<tr><td>Inflation, November</td><td>Consumer prices 3.7% higher than a year earlier</td><td>Verified <a class="cite" href="#src-1" data-n="1">[1]</a></td></tr>
+<tr><td>10 year Treasury yield</td><td>Touched 4.99% after the inflation report, eased to 4.92%</td><td>Verified <a class="cite" href="#src-1" data-n="1">[1]</a></td></tr>
+</tbody></table></div>
+<p>The detail that matters to me is the last row. Long term borrowing costs barely moved, so a jump in rates isn't what knocked 2.9% off the market in a day. What changed overnight is that Nscale, a company building a data center in West Virginia for Anthropic, said it was pausing construction until it can close its financing, which it expects in the first quarter of 2027 (<span class="lab v">Verified</span>) <a class="cite" href="#src-4" data-n="4">[4]</a>. And the same day, Broadcom reported AI chip revenue up 245% from a year earlier, to $22.3 billion, and beat expectations (<span class="lab v">Verified</span>) <a class="cite" href="#src-1" data-n="1">[1]</a>. So you had strong profits and a funding scare landing on the same morning, and the funding scare won.</p>
+<h3 id="what-i-mean-by-a-floor">What I mean by a floor</h3>
+<p>I believe in fundamentals, but only in one direction. At the top end, when the market gets frothy, there's really no ceiling. Valuations can detach completely from earnings and run on narrative, and they can go anywhere. Where I think the efficient market idea actually holds is at the bottom. There's a lot of big institutional money that knows what these businesses are worth, and when prices get down to fair value, it buys, because barring an Enron type scandal the businesses in aggregate are still strong and they still produce revenue (<span class="lab mj">My judgment</span>).</p>
+<p>So when I say floor, I don't mean the market can't drop from here, and I'm not trying to time anything. I mean there's a level where the price is fair for what these businesses actually earn, and over the long term that's the level I care about. The yardstick I trust for that level is Professor Damodaran's valuation math, which is the same method I used for <a href="https://veritas-research.github.io/investment-research/research-notes/nvidia-after-the-10q/">NVIDIA</a> (<span class="lab mj">My judgment</span>).</p>
+<p>The house version of this: say you think a house is worth $1 million. A floor doesn't mean it can never sell for $850,000 in a bad month. It means it isn't going to $500,000 unless something is actually wrong with the house.</p>
+<p>That gives me four things to check. Are lenders still lending, is the price fair, are the profits real, and what does Damodaran's own model say.</p>
+</section>
+
+<section class="sec" id="part-2-are-lenders-still-lending"><h2 class="part"><span class="pn">Part 2</span>Are lenders still lending?</h2>
+<p class="orient">This is the check that went against me the most. The stress is real, but so far it's fenced in.</p>
+<h3 id="where-it-is-tight">Where it's tight</h3>
+<ul>
+<li><strong>Nscale isn't just a headline.</strong> Bloomberg reports it's short on cash after delays in a credit backstop from NVIDIA, that it's postponing its stock market listing, has stopped hiring for many roles, has delayed paying invoices, and is walking away from a $1.65 billion acquisition (<span class="lab r">Reported</span>) <a class="cite" href="#src-4" data-n="4">[4]</a>. Anthropic agreed to spend $45 billion over six years on the first part of that project, and it can walk away if Nscale can't deliver on time (<span class="lab r">Reported</span>) <a class="cite" href="#src-4" data-n="4">[4]</a>.</li>
+<li><strong>I flagged this yesterday without knowing it.</strong> When I wrote about NVIDIA's 10-Q, one of the lines I pulled out was NVIDIA itself saying the smaller AI cloud companies were having delays raising money (<span class="lab v">Verified</span>) <a class="cite" href="#src-20" data-n="20">[20]</a>. One day later, one of them stopped building.</li>
+<li><strong>Banks are getting stricter.</strong> Société Générale told Reuters on December 1 that it's tightening its lending terms for data centers and turning some deals down, and one of its senior executives said banks are selling some of this exposure at a loss. The bank's data center exposure was &euro;7.2 billion at the end of September, up from &euro;5.2 billion at the end of 2025 (<span class="lab v">Verified</span> that they said it) <a class="cite" href="#src-5" data-n="5">[5]</a>.</li>
+<li><strong>The amount of debt is large.</strong> The Fed's November Financial Stability Report says debt issued for advanced computing passed $680 billion by October 2026, about five times all of 2023, and that it went from under 6% of investment grade borrowing by nonfinancial companies to about 31%. It also says the largest US banks have close to $1 trillion of exposure to big tech firms, data center developers, private credit vehicles and utilities (<span class="lab v">Verified</span>) <a class="cite" href="#src-10" data-n="10">[10]</a>.</li>
+<li><strong>The weakest borrowers are paying up.</strong> The lowest rated junk bonds were paying 13.59 percentage points more than Treasuries on December 8 (<span class="lab v">Verified</span>) <a class="cite" href="#src-8" data-n="8">[8]</a>.</li>
+</ul>
+<h3 id="where-it-is-not">Where it isn't</h3>
+<ul>
+<li><strong>Junk bonds overall are calm.</strong> The broad junk bond spread was 3.60 points on December 8 (<span class="lab v">Verified</span>) <a class="cite" href="#src-7" data-n="7">[7]</a>. Think of the spread as the extra interest a risky borrower pays over the government. It goes up when lenders get scared, and 3.60 isn't scared.</li>
+<li><strong>Defaults are falling, not rising.</strong> Moody's puts the global default rate for risky companies at 4.3% in October and expects 3.9% by the end of December (<span class="lab v">Verified</span>) <a class="cite" href="#src-9" data-n="9">[9]</a>.</li>
+<li><strong>Money still shows up, at a price.</strong> Applied Digital just raised $1.49 billion for a data center in Louisiana. It had to pay an 8.5% coupon and sell the notes at about 95.6 cents on the dollar, but the deal got done (<span class="lab v">Verified</span>) <a class="cite" href="#src-6" data-n="6">[6]</a>. It's like a mortgage that still gets approved, just at a worse rate.</li>
+</ul>
+<h3 id="my-take-on-lenders">My take</h3>
+<p>My argument for why this isn't 2008 is that in 2008 the banking infrastructure itself was in trouble. Money had to leave the system, people had to get bailed out, and so prices went way below what the businesses were worth. I don't see that here. What I see is lenders getting pickier about one kind of project (<span class="lab mj">My judgment</span>). But I have to be honest that a lender saying no is a fundamental and not a mood, so I can't file this week under sentiment. The spreads above are also from December 8, two days before the drop, so they may look worse the next time I check.</p>
+</section>
+
+<section class="sec" id="part-3-is-the-price-fair"><h2 class="part"><span class="pn">Part 3</span>Is the price fair?</h2>
+<p class="orient">On next year's profits, yes. On the last ten years of profits, not even close. The gap between those two answers is the whole question.</p>
+<h3 id="two-rulers">Two rulers</h3>
+<div class="tw"><table><thead><tr><th>Ruler</th><th>What it compares</th><th>Reading</th><th>Normal</th><th>Label</th></tr></thead><tbody>
+<tr><td>Forward multiple</td><td>Price against the profits analysts expect over the next 12 months</td><td>17.5 on December 4. About 16.7 at the December 10 close</td><td>19.1 over ten years, 16.4 over 25 years</td><td>Verified <a class="cite" href="#src-11" data-n="11">[11]</a> <a class="cite" href="#src-12" data-n="12">[12]</a>; the 16.7 is my arithmetic</td></tr>
+<tr><td>Trailing multiple</td><td>Price against the profits already earned over the last 12 months</td><td>23.7 on December 4. About 22.5 at the December 10 close</td><td>23.7 over ten years</td><td>Verified <a class="cite" href="#src-11" data-n="11">[11]</a>; the 22.5 is my arithmetic</td></tr>
+<tr><td>Shiller's ten year multiple</td><td>Price against average profits over the last ten years, adjusted for inflation</td><td>38.4 in November</td><td>Median of 16.6 since 1881</td><td>Verified against a page that uses Shiller's data <a class="cite" href="#src-14" data-n="14">[14]</a></td></tr>
+</tbody></table></div>
+<p>The first ruler says fair. The third says only 37 months out of 1,751 since 1881 have ever been more expensive (<span class="lab v">Verified</span>) <a class="cite" href="#src-14" data-n="14">[14]</a>. They disagree because profits jumped. FactSet says the profit estimate for the next 12 months went up 33.6% during 2026 while the index went up 7.4%, which is how the forward multiple fell from 22.0 at the start of the year to under 18 without the market really falling (<span class="lab v">Verified</span>) <a class="cite" href="#src-12" data-n="12">[12]</a>.</p>
+<p>It's like valuing a restaurant on its best year ever, or on its average year. If the best year is the new normal, the first ruler is right and we're at a fair price. If it was a peak, the third ruler is right and fair is a lot lower.</p>
+<h3 id="stocks-against-bonds">Stocks against bonds</h3>
+<p>At about 16.7 times, stocks earn roughly 6.0% on next year's profits, and a 10 year Treasury pays about 4.9%, so the cushion for owning stocks is about 1.1 points. On the profits already earned, stocks yield about 4.4%, which is less than the bond (<span class="lab e">Estimate</span>, from <a class="cite" href="#src-1" data-n="1">[1]</a> <a class="cite" href="#src-11" data-n="11">[11]</a>). That's thin. It's fine if profits keep growing, and it doesn't leave much room if they don't.</p>
+<h3 id="where-past-selloffs-stopped">Where past selloffs stopped</h3>
+<p>FactSet's Dec 4 report puts the forward multiple at 17.5 on a price of 7,405.98, which works out to about $423 of expected profit per unit of the index. Multiply that by the multiples the market has stopped at before and you get a rough map (<span class="lab e">Estimate</span>).</p>
+<div class="tw"><table><thead><tr><th>Stopping point</th><th>Multiple</th><th>S&amp;P 500 level at $423</th><th>Against the 7,047 close</th><th>Label</th></tr></thead><tbody>
+<tr><td>25 year average</td><td>16.4</td><td>About 6,940</td><td>1.5% lower</td><td>Multiple Verified <a class="cite" href="#src-12" data-n="12">[12]</a>; level Estimate</td></tr>
+<tr><td>October 2022, near the low of that selloff</td><td>15.5</td><td>About 6,560</td><td>6.9% lower</td><td>Multiple Verified <a class="cite" href="#src-13" data-n="13">[13]</a>; level Estimate</td></tr>
+<tr><td>November 20, 2008, the 25 year low</td><td>8.6</td><td>About 3,640</td><td>48% lower</td><td>Multiple Verified <a class="cite" href="#src-12" data-n="12">[12]</a>; level Estimate</td></tr>
+</tbody></table></div>
+<p>2022 is the case I can't wave away. The S&amp;P fell about 25% from its January 2022 peak to its October low (<span class="lab v">Verified</span>) <a class="cite" href="#src-18" data-n="18">[18]</a>, and at that low FactSet still had analysts expecting profits to grow 7.0% for the year (<span class="lab v">Verified</span>) <a class="cite" href="#src-13" data-n="13">[13]</a>. Good profits didn't stop that one. My read is that rising rates did the damage, and rates are rising again now (<span class="lab mj">My judgment</span>).</p>
+</section>
+
+<section class="sec" id="part-4-are-the-profits-real"><h2 class="part"><span class="pn">Part 4</span>Are the profits real?</h2>
+<p class="orient">They're real and they're still going up. They're also leaning on two sectors more than I'd like.</p>
+<h3 id="what-is-holding-up">What's holding up</h3>
+<ul>
+<li><strong>Growth is big and it's broad.</strong> Fourth quarter profits are expected to be 29.5% higher than a year ago, and ten of the eleven sectors are expected to grow (<span class="lab v">Verified</span>) <a class="cite" href="#src-11" data-n="11">[11]</a>.</li>
+<li><strong>Estimates are going up, which is unusual.</strong> Analysts normally cut their numbers as a quarter goes on, by about 2.3% on average over the last five years. This quarter they've raised them 1.5% (<span class="lab v">Verified</span>) <a class="cite" href="#src-11" data-n="11">[11]</a>.</li>
+<li><strong>Companies are saying the same thing.</strong> Of the 108 companies that have given guidance for the quarter, 56 guided up, against a five year average of 42 (<span class="lab v">Verified</span>) <a class="cite" href="#src-11" data-n="11">[11]</a>.</li>
+<li><strong>The economy is growing.</strong> The US economy grew at a 4.3% annual rate in the third quarter, and the income side measure of the same thing was 4.4% (<span class="lab v">Verified</span>) <a class="cite" href="#src-15" data-n="15">[15]</a>.</li>
+</ul>
+<h3 id="what-it-is-leaning-on">What it's leaning on</h3>
+<div class="tw"><table><thead><tr><th>Sector</th><th>Expected profit growth, Q4 2026</th><th>Profit margin now</th><th>Five year average margin</th><th>Label</th></tr></thead><tbody>
+<tr><td>Energy</td><td>156.9%</td><td>14.6%</td><td>10.1%</td><td>Verified <a class="cite" href="#src-11" data-n="11">[11]</a></td></tr>
+<tr><td>Information technology</td><td>60.5%, or 19.6% without the chip makers</td><td>33.2%</td><td>25.9%</td><td>Verified <a class="cite" href="#src-11" data-n="11">[11]</a></td></tr>
+<tr><td><strong>Whole index</strong></td><td><strong>29.5%</strong></td><td><strong>15.0%</strong></td><td><strong>12.6%</strong></td><td>Verified <a class="cite" href="#src-11" data-n="11">[11]</a></td></tr>
+</tbody></table></div>
+<p>The index is keeping 15 cents of every dollar of sales as profit, against a five year average of 12.6 cents, and the extra is sitting mostly in chips and oil. Both of those are boom and bust businesses. If margins went back to their five year average and sales stayed the same, that fair looking 16.7 multiple would really be about 19.8 (<span class="lab e">Estimate</span>).</p>
+<h3 id="my-take-on-profits">My take</h3>
+<p>Businesses with good, solid operations tend to have pretty steady earnings, and I'd expect most of the S&amp;P 500 to be able to weather a storm, keep investing and come out the other side (<span class="lab mj">My judgment</span>). So I do assume some degradation of margins from here. What I don't assume is that they fall off a cliff. That's a judgment call and it's the one the whole valuation rests on.</p>
+</section>
+
+<section class="sec" id="part-5-what-damodarans-model-says"><h2 class="part"><span class="pn">Part 5</span>What Damodaran's model says it's worth</h2>
+<p>Professor Damodaran publishes a spreadsheet at the start of every month that works out what the S&amp;P 500 is worth. I downloaded the December one, which he saved on November 30 (<span class="lab v">Verified</span>) <a class="cite" href="#src-17" data-n="17">[17]</a>. It works like this: take the cash companies pay out to shareholders through dividends and buybacks, grow it for five years, and then ask what you'd pay for that stream today if you wanted a certain extra return over government bonds. That extra return is the equity risk premium. A higher premium means investors are more nervous, and it means a lower fair price.</p>
+<h3 id="his-number">His number</h3>
+<div class="tw"><table><thead><tr><th>Input or result in his sheet</th><th>Value</th><th>Label</th></tr></thead><tbody>
+<tr><td>S&amp;P 500 level he used</td><td>7,344.73</td><td>Verified <a class="cite" href="#src-17" data-n="17">[17]</a></td></tr>
+<tr><td>10 year Treasury rate</td><td>4.96%</td><td>Verified <a class="cite" href="#src-17" data-n="17">[17]</a></td></tr>
+<tr><td>Profit growth for the next five years (analysts' top down forecast)</td><td>15.9% a year</td><td>Verified <a class="cite" href="#src-17" data-n="17">[17]</a></td></tr>
+<tr><td>Premium he values the index at (his average since 1960)</td><td>4.25%</td><td>Verified <a class="cite" href="#src-17" data-n="17">[17]</a></td></tr>
+<tr><td><strong>Intrinsic value of the index</strong></td><td><strong>6,858.54</strong></td><td>Verified <a class="cite" href="#src-17" data-n="17">[17]</a></td></tr>
+<tr><td>Premium the market was actually offering on December 1</td><td>4.62% on his headline measure, 3.97% on the simpler one</td><td>Verified <a class="cite" href="#src-16" data-n="16">[16]</a> <a class="cite" href="#src-17" data-n="17">[17]</a></td></tr>
+</tbody></table></div>
+<p>So on his sheet, fair value is about 6,860, and the December 10 close of 7,047 is 2.7% above it (<span class="lab e">Estimate</span> for the gap). His two measures of the premium land on either side of his long run average, one a bit above and one a bit below, which is another way of saying the market is priced about where it usually is.</p>
+<p>I rebuilt his calculation in a short script so I could change the inputs, and it gives back his own cells to the decimal, 6,858.5 for the value and 3.974% for the premium. Everything in the next table is his method with one input changed (<span class="lab e">Estimate</span>) <a class="cite" href="#src-21" data-n="21">[21]</a>.</p>
+<h3 id="where-the-floor-could-move">Where the floor could move</h3>
+<div class="tw"><table><thead><tr><th>Scenario</th><th>Premium</th><th>Profit growth, next 5 years</th><th>Value of the index</th><th>Against the 7,047 close</th></tr></thead><tbody>
+<tr><td><strong>His sheet</strong></td><td>4.25%</td><td>15.9%</td><td><strong>6,859</strong></td><td>2.7% lower</td></tr>
+<tr><td>Investors ask for the last decade's average premium</td><td>5.08%</td><td>15.9%</td><td>5,710</td><td>19.0% lower</td></tr>
+<tr><td>Profits grow at their last decade pace</td><td>4.25%</td><td>12.5%</td><td>5,938</td><td>15.7% lower</td></tr>
+<tr><td>Both at once</td><td>5.08%</td><td>12.5%</td><td>4,949</td><td>29.8% lower</td></tr>
+</tbody></table></div>
+<p>All <span class="lab e">Estimate</span>. The 5.08% and the 12.5% aren't numbers I made up, they're both in his spreadsheet as the last decade's averages (<span class="lab v">Verified</span>) <a class="cite" href="#src-17" data-n="17">[17]</a>. The big assumption in the first row is that profits grow 15.9% a year for five years. Today's price needs about 16.5% a year at a 4.25% premium (<span class="lab e">Estimate</span>). That's a lot of growth to count on, and it's the same question as Part 4.</p>
+<div class="fig" id="ladder"></div>
+<div class="fig calc" id="calc"></div>
+</section>
+
+<section class="sec" id="take-away-is-there-a-floor"><h2 class="part">Take away: is there a floor?</h2>
+<p>Yes, and we're close to it, but I had the reason partly wrong.</p>
+<ul>
+<li><strong>We're near fair value.</strong> Damodaran's sheet says 6,860 and the 25 year average multiple says about 6,940. The market closed at 7,047. That's close enough that trying to time the exact fair price is a fool's errand (<span class="lab mj">My judgment</span>).</li>
+<li><strong>The floor is a range.</strong> If nothing breaks, it's around 6,860 to 6,940. If investors get more nervous or growth slows to its usual pace, it's around 5,700 to 5,900. It would take both at once, or a real banking problem, to go lower than that (<span class="lab e">Estimate</span>).</li>
+<li><strong>It wasn't just sentiment.</strong> A builder that can't get financed and a Fed that's still raising rates are fundamentals. I was right that profits are strong. I was wrong to say fundamentals had nothing to do with the selling.</li>
+<li><strong>Overshoots happen and I'm fine with that.</strong> In 2008 the market went to about half its normal multiple, 8.6 against a 25 year average of 16.4 (<span class="lab v">Verified</span>) <a class="cite" href="#src-12" data-n="12">[12]</a>. People who bought at fair value were right in the end, they just sat on losses first. I can't time that, so buying at fair value going forward is all I can do (<span class="lab mj">My judgment</span>).</li>
+</ul>
+<h3 id="where-this-could-be-wrong">Where this could be wrong</h3>
+<ul>
+<li><strong>Margins.</strong> Everything that looks fair depends on the index keeping about 15% of sales as profit. If chips and oil roll over together, fair value drops while I'm standing on it (<span class="lab e">Estimate</span>).</li>
+<li><strong>The funding problem spreads.</strong> If what happened to Nscale turns out to be the first of many instead of one weak company, some of the AI spending that's driving profit growth doesn't happen, and the banks' exposure starts to matter (<span class="lab mj">My judgment</span>).</li>
+<li><strong>Rates.</strong> The Fed expects to keep raising. A higher Treasury rate lowers what stocks are worth in the same model, and I think it's what did the damage in 2022 (<span class="lab mj">My judgment</span>).</li>
+<li><strong>The ten year ruler.</strong> If today's profits are a peak and not a new normal, Shiller's 38 is the right reading and none of the levels above are low enough.</li>
+<li><strong>Old data.</strong> The credit spreads are from December 8 and FactSet's numbers are from December 4, both before the drop.</li>
+</ul>
+</section>
+
+<section class="sec" id="what-happens-next"><h2 class="part">What happens next</h2>
+<p>This is version 1. I'll rerun the same model when any of these land.</p>
+<div class="tw"><table><thead><tr><th>When</th><th>What to watch</th><th>Supports the read</th><th>Weakens it</th></tr></thead><tbody>
+<tr><td>Weekly</td><td>FactSet's profit estimates</td><td>Estimates keep rising through the selloff</td><td>Estimates start getting cut</td></tr>
+<tr><td>Any time</td><td>Junk bond spreads</td><td>The broad spread stays near 3.6 points</td><td>It moves up fast, or the stress spreads beyond AI builders</td></tr>
+<tr><td>First quarter of 2027</td><td>Nscale's financing</td><td>It closes and construction restarts</td><td>It doesn't close, or other builders pause too</td></tr>
+<tr><td>Start of each month</td><td>Damodaran's updated spreadsheet</td><td>His value holds near 6,860 or rises</td><td>He cuts growth, or the Treasury rate jumps</td></tr>
+<tr><td>Mid January 2027</td><td>Fourth quarter earnings season</td><td>Margins hold near 15%</td><td>Margins slip in technology and energy</td></tr>
+<tr><td>2027 Fed meetings</td><td>Rate decisions</td><td>Fewer hikes than the two officials expect</td><td>More than two</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="sec" id="methodology"><h2 class="part">Methodology</h2>
+<p>I started from my own view and went looking for the case against it in four places: lenders, prices, profits, and Damodaran's model. For each number I opened the original release, dataset or spreadsheet, and where I could only get a wire story I say so. The multiples come from FactSet's weekly Earnings Insight reports. The valuation is Damodaran's December 2026 implied equity risk premium spreadsheet, rebuilt in a script that reproduces his cells before any input is changed. His sheet is set to his simpler cash flow measure, and the calculator page in it is labelled November even though the inputs are from the start of December, which moves the result by well under 1%. The model script is in the <a href="https://github.com/Veritas-Research/investment-research/tree/main/research-notes/sp500-fundamentals-floor/model">model folder</a>.</p>
+</section>
+
+<section class="sec" id="sources">
+  <h2 class="part">Sources</h2>
+  <div class="srcbar">
+    <input id="q" type="search" placeholder="Search sources (e.g. FactSet, Damodaran, Fed, 12)" aria-label="Search sources">
+    <span class="count" id="count"></span>
+  </div>
+  <div class="chips" id="catChips" role="group" aria-label="Filter by topic"></div>
+  <div class="chips" id="typeChips" role="group" aria-label="Filter by type"></div>
+  <div id="srcList" aria-live="polite"></div>
+</section>
+
+<footer>
+  <span>Last updated: December 10, 2026 · Version: 1.0 · License: CC BY 4.0 · Next update: when Damodaran's January spreadsheet is out, or sooner if a trigger above hits</span>
+  <span>Veritas Research. Not investment advice.</span>
+</footer>
+</main>
+<div class="tip" id="tip" role="status"></div>
+
+<script>
+/* Same math as model/sp500_floor_run.py: a rebuild of the "Impl premium calculator" sheet in Damodaran's ERPDec26.xlsx. */
+const DM={e0:261.65,payout:0.6351999785022489,frac:1/6};
+function spxValue(erp,g,rf){
+  const r=rf+erp;let e=DM.e0,cf=[];
+  for(let i=0;i<5;i++){e*=1+g;cf.push(e*DM.payout)}
+  const term=cf[4]*(1+rf)/(r-rf);let pv=0;
+  for(let i=0;i<5;i++){let c=i===0?cf[i]*DM.frac:cf[i];if(i===4)c+=term;pv+=c/Math.pow(1+r,DM.frac+i)}
+  return pv;
+}
+function solve(f,lo,hi,target){
+  if((f(lo)-target)*(f(hi)-target)>0)return null;
+  for(let i=0;i<80;i++){const m=(lo+hi)/2;if((f(lo)-target)*(f(m)-target)<=0)hi=m;else lo=m}
+  return (lo+hi)/2;
+}
+const SOURCES=[{"n": 1, "cat": "The selloff", "t": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high (Associated Press, via Spectrum News), December 10, 2026", "l": [{"t": "Link", "u": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"}], "h": "spectrumlocalnews.com", "ty": "News", "sec": []}, {"n": 2, "cat": "The selloff", "t": "How major US stock indexes fared Thursday 12/10/2026 (Associated Press, via Yahoo Finance)", "l": [{"t": "Link", "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"}], "h": "finance.yahoo.com", "ty": "News", "sec": []}, {"n": 3, "cat": "The Fed and the economy", "t": "Fed raises its benchmark rate and signals more increases next year (Associated Press, via PBS NewsHour), December 9, 2026", "l": [{"t": "Link", "u": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2"}], "h": "pbs.org", "ty": "News", "sec": []}, {"n": 4, "cat": "Lenders", "t": "Nscale Pauses Construction of a Major Data Center for Anthropic (Bloomberg, via Yahoo Finance), December 10, 2026", "l": [{"t": "Link", "u": "https://uk.finance.yahoo.com/news/nscale-pauses-construction-major-data-232902967.html"}], "h": "uk.finance.yahoo.com", "ty": "News", "sec": []}, {"n": 5, "cat": "Lenders", "t": "SocGen prepares for slowdown in AI-driven data centre financing (Reuters, via Euronext Live), December 1, 2026", "l": [{"t": "Link", "u": "https://live.euronext.com/en/financial-news/socgen-prepares-slowdown-ai-driven-data-centre-financing"}], "h": "live.euronext.com", "ty": "News", "sec": []}, {"n": 6, "cat": "Lenders", "t": "Applied Digital prices $1.49B of secured notes for Louisiana AI data center (Dealroom), December 8, 2026", "l": [{"t": "Link", "u": "https://dealroom.co/news/180114-applied-digital-prices-1-49b-of-secured-notes-for-louisiana-ai-data-cent/"}], "h": "dealroom.co", "ty": "News", "sec": []}, {"n": 7, "cat": "Lenders", "t": "ICE BofA US High Yield Index Option-Adjusted Spread (FRED, St. Louis Fed), 3.60% on December 8, 2026", "l": [{"t": "Link", "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"}], "h": "fred.stlouisfed.org", "ty": "Dataset", "sec": []}, {"n": 8, "cat": "Lenders", "t": "ICE BofA CCC and Lower US High Yield Index Option-Adjusted Spread (FRED, St. Louis Fed), 13.59% on December 8, 2026", "l": [{"t": "Link", "u": "https://fred.stlouisfed.org/series/BAMLH0A3HYC"}], "h": "fred.stlouisfed.org", "ty": "Dataset", "sec": []}, {"n": 9, "cat": "Lenders", "t": "Moody's Default Trends, October 2026", "l": [{"t": "Link", "u": "https://www.moodys.com/web/en/us/insights/data-stories/1502494-default-trends-october-2026.html"}], "h": "moodys.com", "ty": "Primary", "sec": []}, {"n": 10, "cat": "Lenders", "t": "Federal Reserve Financial Stability Report, November 2026, Box 2.2: Leverage in the Data Center Buildout", "l": [{"t": "Link", "u": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf"}], "h": "federalreserve.gov", "ty": "Primary", "sec": []}, {"n": 11, "cat": "Prices and profits", "t": "FactSet Earnings Insight, December 4, 2026", "l": [{"t": "Link", "u": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"}], "h": "advantage.factset.com", "ty": "Primary", "sec": []}, {"n": 12, "cat": "Prices and profits", "t": "Lowest Forward 12-Month P/E Ratio for the S&P 500 in More Than 3 Years (FactSet Insight), November 9, 2026", "l": [{"t": "Link", "u": "https://insight.factset.com/lowest-forward-12-month-p/e-ratio-for-the-sp-500-in-more-than-3-years"}], "h": "insight.factset.com", "ty": "Primary", "sec": []}, {"n": 13, "cat": "Prices and profits", "t": "FactSet Earnings Insight, October 14, 2022", "l": [{"t": "Link", "u": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_101422.pdf"}], "h": "go.factset.com", "ty": "Primary", "sec": []}, {"n": 14, "cat": "Prices and profits", "t": "S&P 500 CAPE ratio, monthly, built on Robert Shiller's data (Trader Markus), December 2026", "l": [{"t": "Link", "u": "https://tradermarkus.com/cape-ratio/"}], "h": "tradermarkus.com", "ty": "Dataset", "sec": []}, {"n": 15, "cat": "The Fed and the economy", "t": "Gross Domestic Product (Second Estimate) and Corporate Profits, 3rd Quarter 2026 (Bureau of Economic Analysis), November 25, 2026", "l": [{"t": "Link", "u": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"}], "h": "bea.gov", "ty": "Primary", "sec": []}, {"n": 16, "cat": "Damodaran's model", "t": "Aswath Damodaran's home page at NYU Stern: implied equity risk premium, December 1, 2026", "l": [{"t": "Link", "u": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm"}], "h": "pages.stern.nyu.edu", "ty": "Primary", "sec": []}, {"n": 17, "cat": "Damodaran's model", "t": "Aswath Damodaran, implied equity risk premium spreadsheet for December 2026 (ERPDec26.xlsx)", "l": [{"t": "Link", "u": "https://pages.stern.nyu.edu/~adamodar/pc/implprem/ERPDec26.xlsx"}], "h": "pages.stern.nyu.edu", "ty": "Primary", "sec": []}, {"n": 18, "cat": "Prices and profits", "t": "2022 stock market decline (Wikipedia)", "l": [{"t": "Link", "u": "https://en.wikipedia.org/wiki/2022_stock_market_decline"}], "h": "en.wikipedia.org", "ty": "Reference", "sec": []}, {"n": 19, "cat": "The selloff", "t": "What The Bond Market Says Investors Should Do During The Stock Market Correction (Forbes), November 24, 2026", "l": [{"t": "Link", "u": "https://www.forbes.com/sites/chrisgunster/2026/11/24/what-the-bond-market-is-saying-about-the-stock-market-correction/"}], "h": "forbes.com", "ty": "News", "sec": []}, {"n": 20, "cat": "Veritas Research", "t": "NVIDIA After the 10-Q (what I wrote yesterday)", "l": [{"t": "Link", "u": "https://veritas-research.github.io/investment-research/research-notes/nvidia-after-the-10q/"}], "h": "veritas-research.github.io", "ty": "Previous piece and model", "sec": []}, {"n": 21, "cat": "Veritas Research", "t": "Model script for this piece: sp500_floor_run.py", "l": [{"t": "Link", "u": "https://github.com/Veritas-Research/investment-research/tree/main/research-notes/sp500-fundamentals-floor/model"}], "h": "github.com", "ty": "Previous piece and model", "sec": []}];
+const $=id=>document.getElementById(id);
+const esc=v=>String(v).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const PRICE=7046.57;
+const fmt=v=>Math.round(v).toLocaleString("en-US");
+/* theme switch: dark first */
+(function(){const sw=$("themeSw"),root=document.documentElement;
+const isDark=()=>root.getAttribute("data-theme")!=="light";
+const sync=()=>sw.setAttribute("aria-checked",isDark()?"true":"false");
+sw.addEventListener("click",()=>{const d=!isDark();root.setAttribute("data-theme",d?"dark":"light");try{localStorage.setItem("vr-theme",d?"dark":"light")}catch(e){}sync()});sync()})();
+/* tooltip */
+const tip=$("tip");
+document.addEventListener("pointermove",e=>{const t=e.target.closest&&e.target.closest("[data-tip]");
+  if(t){tip.textContent=t.getAttribute("data-tip");tip.style.opacity=1;tip.style.left=Math.min(e.clientX+12,innerWidth-290)+"px";tip.style.top=(e.clientY+14)+"px"}else tip.style.opacity=0});
+
+
+/* ---------- ladder ---------- */
+function ladder(){
+  const el=$("ladder");if(!el)return;
+  const rows=[["December 10 close","Where the market is",PRICE,1],
+    ["25 year average multiple","16.4 times next year's profits",16.4*7405.98/17.5,0],
+    ["Damodaran's sheet","4.25% premium, 15.9% growth",spxValue(0.0425,0.15891471275579527,0.0496),0],
+    ["2022 style stopping point","15.5 times next year's profits",15.5*7405.98/17.5,0],
+    ["Slower growth","4.25% premium, 12.5% growth",spxValue(0.0425,0.12456963753067529,0.0496),0],
+    ["More nervous investors","5.08% premium, 15.9% growth",spxValue(0.05084444444444444,0.15891471275579527,0.0496),0],
+    ["Both at once","5.08% premium, 12.5% growth",spxValue(0.05084444444444444,0.12456963753067529,0.0496),0]];
+  const lo=4000,hi=7400;
+  el.innerHTML=`<div class="ft">Where the floor could be: S&amp;P 500 levels from this piece</div>
+  <div class="fs">Bars run from 4,000 to 7,400. Each level is an estimate from Part 3 or Part 5, not a forecast. The percentage is the distance below the December 10 close.</div>
+  <div class="ladder">${rows.map(r=>`<div class="lrow${r[3]?" now":""}"><span class="ll"><b>${r[0]}</b></span><span class="lb" data-tip="${r[0]}: ${fmt(r[2])}"><i style="width:${Math.max(0,Math.min(100,(r[2]-lo)/(hi-lo)*100)).toFixed(1)}%"></i></span><span class="lv">${fmt(r[2])}</span><span class="lp">${r[1]}${r[3]?"":" · "+((1-r[2]/PRICE)*100).toFixed(1)+"% lower"}</span></div>`).join("")}</div>
+  <div class="fs">Sources: <a class="cite" href="#src-11" data-n="11">[11]</a> <a class="cite" href="#src-12" data-n="12">[12]</a> <a class="cite" href="#src-13" data-n="13">[13]</a> <a class="cite" href="#src-17" data-n="17">[17]</a> <a class="cite" href="#src-21" data-n="21">[21]</a>.</div>`;
+}
+/* ---------- calculator ---------- */
+function calc(){
+  const el=$("calc");if(!el)return;
+  const GA=15.891471275579527,GH=12.456963753067529,ED=5.084444444444444;
+  const PRE={"Damodaran's sheet":{erp:4.25,g:GA,rf:4.96},"More nervous investors":{erp:ED,g:GA,rf:4.96},"Slower growth":{erp:4.25,g:GH,rf:4.96},"Both at once":{erp:ED,g:GH,rf:4.96}};
+  const C=[["erp","Extra return investors ask for over bonds (the premium)",2.5,7,2,"%"],["g","Profit growth per year, next 5 years",0,25,1,"%"],["rf","10 year Treasury rate",3,7,2,"%"],["p","S&P 500 level to test",4000,9000,2,"#"]];
+  el.innerHTML=`<div class="ft">Try it: test the level yourself</div>
+  <div class="fs">Same <a href="https://github.com/Veritas-Research/investment-research/tree/main/research-notes/sp500-fundamentals-floor/model">model</a> as the table above: Damodaran's December 2026 sheet, with his cash payout and his base earnings. Pick a story, then move any slider.</div>
+  <div class="presets" id="pre">${Object.keys(PRE).map(k=>`<button type="button" data-k="${k}">${k}</button>`).join("")}</div>
+  <div class="cgrid"><div class="ctrls">${C.map(c=>`<div class="ctrl"><label for="c_${c[0]}">${c[1]} <b id="v_${c[0]}"></b></label><input type="range" id="c_${c[0]}" min="${c[2]}" max="${c[3]}" step="any"></div>`).join("")}</div>
+  <div class="outs"><div class="o hi"><span>Value of the index</span><b id="o_val"></b></div><div class="o"><span>Tested level as a share of value</span><b id="o_pct"></b></div>
+  <div class="o"><span>Premium the tested level offers</span><b id="o_e"></b></div><div class="o"><span>Growth that justifies the tested level</span><b id="o_g"></b></div>
+  <p class="verdict" id="o_v"></p></div></div>`;
+  const set=v=>{for(const k in v)$("c_"+k).value=v[k];upd()};
+  const val=k=>parseFloat($("c_"+k).value);
+  function upd(){
+    const erp=val("erp")/100,g=val("g")/100,rf=val("rf")/100,p=val("p");
+    for(const c of C){const v=val(c[0]);$("v_"+c[0]).textContent=c[5]==="#"?v.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2}):v.toFixed(c[4])+"%"}
+    const v=spxValue(erp,g,rf);
+    $("o_val").textContent=fmt(v);
+    $("o_pct").textContent=Math.round(p/v*100)+"%";
+    const ei=solve(x=>spxValue(x,g,rf),0.005,0.2,p),gi=solve(x=>spxValue(erp,x,rf),-0.2,0.6,p);
+    $("o_e").textContent=ei===null?"out of range":(ei*100).toFixed(2)+"%";
+    $("o_g").textContent=gi===null?"out of range":(gi*100).toFixed(1)+"%";
+    $("o_v").textContent=p>=v?`On these assumptions the index is worth about ${fmt(v)}. The tested level of ${fmt(p)} is ${((p/v-1)*100).toFixed(1)}% above that.`:`On these assumptions the index is worth about ${fmt(v)}. The tested level of ${fmt(p)} is ${((1-p/v)*100).toFixed(1)}% below that.`;
+    document.querySelectorAll("#pre button").forEach(b=>{const q=PRE[b.dataset.k];b.classList.toggle("on",Math.abs(val("erp")-q.erp)<1e-6&&Math.abs(val("g")-q.g)<1e-6&&Math.abs(val("rf")-q.rf)<1e-6)});
+  }
+  el.querySelectorAll("input").forEach(i=>i.addEventListener("input",upd));
+  $("pre").addEventListener("click",e=>{const b=e.target.closest("button");if(b)set(PRE[b.dataset.k])});
+  set({...PRE["Damodaran's sheet"],p:PRICE});
+}
+/* ---------- sources explorer ---------- */
+function sources(){
+  const cats=["All",...new Set(SOURCES.map(s=>s.cat))],types=["All types",...new Set(SOURCES.map(s=>s.ty))];
+  let fc="All",ft="All types";
+  const secId=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,48);
+  $("catChips").innerHTML=cats.map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===fc}">${esc(c)}</button>`).join("");
+  $("typeChips").innerHTML=types.map(c=>`<button type="button" data-t="${esc(c)}" aria-pressed="${c===ft}">${esc(c)}</button>`).join("");
+  function render(){
+    const q=$("q").value.trim().toLowerCase();
+    const rows=SOURCES.filter(s=>(fc==="All"||s.cat===fc)&&(ft==="All types"||s.ty===ft)&&(!q||(s.n+" "+s.t+" "+s.h+" "+s.cat+" "+s.sec.join(" ")).toLowerCase().includes(q)));
+    $("count").textContent=rows.length+" of "+SOURCES.length+" sources";
+    $("srcList").innerHTML=rows.map(s=>`<div class="srow" id="src-${s.n}"><span class="sn">[${s.n}]</span><div><div class="st">${esc(s.t)}</div>
+      <div class="sl">${s.l.map(l=>`<a href="${esc(l.u)}" target="_blank" rel="noopener">${esc(l.t)}</a>`).join("")}</div>
+      <div class="sm"><span>${esc(s.h)}</span><span>${esc(s.ty)}</span><span>${esc(s.cat)}</span>${s.sec.map(t=>`<a class="sec" href="#${secId(t)}">${esc(t)}</a>`).join("")}</div></div></div>`).join("")||`<div class="srow"><span></span><div class="st">No source matches that search.</div></div>`}
+  $("q").addEventListener("input",render);
+  $("catChips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;fc=b.dataset.c;$("catChips").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
+  $("typeChips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;ft=b.dataset.t;$("typeChips").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
+  document.addEventListener("click",e=>{const a=e.target.closest("a.cite");if(!a)return;e.preventDefault();
+    $("q").value="";fc="All";ft="All types";$("catChips").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c==="All"));$("typeChips").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.t==="All types"));render();
+    const r=$("src-"+a.dataset.n);if(r){$("sources").scrollIntoView({block:"start"});const list=$("srcList");list.scrollTop=r.offsetTop-list.offsetTop-8;r.classList.remove("hl");void r.offsetWidth;r.classList.add("hl")}});
+  render();
+}
+
+ladder();calc();sources();
+</script>
+</body></html>

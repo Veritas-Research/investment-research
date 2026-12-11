@@ -17,6 +17,7 @@ This is where I think out loud. Some notes are market commentary on whole sector
 | [Google's Quiet Giant: Google fell 30% from its high. Is Search breaking, or is the market reading the wrong number?](https://veritas-research.github.io/investment-research/research-notes/google-quiet-giant/) | Market note | Interactive page |
 | [NVIDIA at $125: Is the business still solid, and is the stock undervalued?](https://veritas-research.github.io/investment-research/research-notes/nvidia-at-125/) | Market note | Interactive page |
 | [NVIDIA After the 10-Q: What the filing changed, and what a smaller NVIDIA is worth](https://veritas-research.github.io/investment-research/research-notes/nvidia-after-the-10q/) | Market note, follow up | Interactive page |
+| [Is There a Floor? What the S&P 500 is worth after a 10% drop](https://veritas-research.github.io/investment-research/research-notes/sp500-fundamentals-floor/) | Market note | Interactive page |
 | [The System Cost of Renewables, EROI and China's Solar Tell](./The%20System%20Cost%20of%20Renewables%20-%20EROI%20and%20China's%20Solar%20Tell.md) | Market note | Written note |
 
 EROI is Energy Return on Investment.
