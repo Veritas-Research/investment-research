@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>State of AI 2026: a visual map</title>
+<meta name="description" content="OpenRouter's State of AI 2026 report turned into a map: eight findings you can open one at a time, with the charts redrawn from its public data.">
+<meta property="og:title" content="State of AI 2026: a visual map">
+<meta property="og:description" content="OpenRouter's State of AI 2026 report turned into a map: eight findings you can open one at a time, with the charts redrawn from its public data.">
+<meta property="og:type" content="article">
+<script>try{var s=localStorage.getItem("vr-theme");if(s==="dark"||s==="light")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Direction B, Data desk. Same tokens as Part 1. */
+:root{--bg:#EDF0EF;--panel:#FFFFFF;--ink:#111A1C;--ink2:#2B3739;--mute:#55646A;--line:#D2D9DA;--soft:#E3E9E8;--focus:#2B5797;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0D1213;--panel:#151C1E;--ink:#E7EEEE;--ink2:#C6D1D2;--mute:#95A6A9;--line:#273335;--soft:#1D282A;--focus:#E9A23B;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0D1213;--panel:#151C1E;--ink:#E7EEEE;--ink2:#C6D1D2;--mute:#95A6A9;--line:#273335;--soft:#1D282A;--focus:#E9A23B;color-scheme:dark}
+:root{--hatch:repeating-linear-gradient(135deg,var(--soft) 0 4px,var(--line) 4px 6px)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Atkinson Hyperlegible',Verdana,sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--ink);text-decoration-color:var(--mute);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--focus);outline-offset:4px}
+/* top bar */
+.topbar{border-bottom:1px solid var(--line)}
+.tb-in{max-width:1120px;margin:0 auto;padding:22px 40px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.tb-r{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-family:'Schibsted Grotesk',sans-serif;font-weight:800;font-size:17px;letter-spacing:-0.01em;color:var(--ink);text-decoration:none}
+.brand:hover,.brand:focus-visible{text-decoration:underline}
+.series{font-family:'Schibsted Grotesk',sans-serif;font-weight:500;font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink2);background:var(--panel);text-decoration:none}
+.switch{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 4px;background:transparent;border:0;cursor:pointer;color:var(--ink2);font:500 13px 'Schibsted Grotesk',sans-serif}
+.switch .trk{position:relative;display:inline-block;width:40px;height:24px;border-radius:999px;background:var(--soft);border:1px solid var(--line)}
+.switch .knob{position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:var(--mute);transition:left .15s}
+.switch[aria-checked="true"] .trk{background:var(--ink)}
+.switch[aria-checked="true"] .knob{left:18px;background:var(--panel)}
+@media (prefers-reduced-motion:reduce){.switch .knob,[id^=xb]{transition:none!important}}
+.wrap{max-width:1120px;margin:0 auto;padding:32px 40px 72px;display:flex;flex-direction:column;gap:72px}
+:root{--soft2:var(--ink2);--deep:var(--panel);--c1:#2B5797;--c2:#B4501A;--c3:#111A1C;--dim:#8A999D}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--c1:#7FB2E8;--c2:#E9A23B;--c3:#E7EEEE;--dim:#6E8085}}
+:root[data-theme="dark"]{--c1:#7FB2E8;--c2:#E9A23B;--c3:#E7EEEE;--dim:#6E8085}
+*{box-sizing:border-box;min-width:0}
+body{font-size:17px;line-height:1.55;overflow-x:clip}
+.w{max-width:1120px;margin:auto;padding-inline:40px}@media(max-width:760px){.w{padding-inline:20px}}
+h1,h2,h3,p{margin:0}h1,h2,h3,.c,.n{font-family:'Schibsted Grotesk',sans-serif}h1,h2{font-weight:800;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}h2{font-weight:700}h3{font-size:16px;font-weight:700;line-height:1.3}
+svg{display:block;width:100%;touch-action:pan-y}
+svg text{fill:var(--mute);font-size:13px;font-family:inherit}
+.key{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:14px;color:var(--mute);margin:4px 0 6px;font-variant-numeric:tabular-nums}
+.key b{color:var(--ink);font-weight:600}.key i{display:inline-block;width:16px;border-top:3px solid;vertical-align:middle;margin-right:6px}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<header class="topbar"><div class="tb-in"><a class="brand" href="https://github.com/Veritas-Research/investment-research">Veritas Research</a><div class="tb-r"><a class="series" href="https://github.com/Veritas-Research/investment-research/tree/main/research-notes">Research notes · State of AI 2026</a><button type="button" class="switch" id="themeSw" role="switch" aria-checked="false"><span class="trk" aria-hidden="true"><span class="knob"></span></span>Dark mode</button></div></div></header>
+<style>
+.hero{padding-block:clamp(24px,4vw,48px) 20px}@media(max-width:760px){.tb-in{padding:12px 20px;gap:10px}}
+h1{font-size:clamp(34px,5.4vw,54px);max-width:21ch}.note{background:var(--soft);border-radius:10px;padding:14px 18px;font-size:14px;max-width:none!important}.note a{color:var(--ink)}
+.hero p{color:var(--mute);max-width:62ch;margin-top:12px}
+#hero{margin-top:20px}
+</style>
+<header class="w hero">
+<h1>State of AI 2026: use grew 52 times, spending grew 8</h1>
+<p>I went through OpenRouter’s State of AI 2026 report and wanted a way to take it in without reading the whole thing, so I turned it into a map. OpenRouter sends requests to many different AI models, and this is a year of its own traffic. The chart shows paid use since January, and below it are eight findings you can open one at a time.</p>
+<p class="note">The views here are my own and have nothing to do with my employer. This is research, not investment advice. The data and findings are OpenRouter’s, and the “So what” lines are my own read. I used this report in <a href="https://veritas-research.github.io/investment-research/research-notes/the-compute-question/part-2-update/">The Compute Question, Part 2: end of year update</a>.</p>
+<div id="hero"></div>
+</header>
+
+<style>
+.list{background:var(--panel);border-block:1px solid var(--line);padding:clamp(24px,4vw,44px) 0}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+h2{font-size:clamp(24px,3.2vw,32px)}
+button{font:inherit;color:var(--ink);border:1px solid var(--line);background:var(--panel);border-radius:999px;min-height:44px;padding:0 16px;cursor:pointer}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 170px 200px 20px;gap:8px 24px;align-items:center;padding:16px 0}
+summary::-webkit-details-marker{display:none}
+summary:hover .c{text-decoration:underline;text-underline-offset:4px}
+.c{font-size:20px;line-height:1.25;font-weight:700}
+.n{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}.n s{text-decoration:none;color:var(--mute)}
+.n small{font-family:'Atkinson Hyperlegible',Verdana,sans-serif;font-weight:400;display:block;font-size:13px;color:var(--mute);white-space:normal;line-height:1.3}
+.x{width:10px;height:10px;border:solid var(--mute);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .15s}
+details[open] .x{transform:rotate(225deg)}
+.spark{height:40px}
+.body{padding:4px 0 32px}
+.body ul{margin:0 0 24px;padding-left:18px;max-width:70ch}.body li{margin-bottom:6px}
+.so{color:var(--ink);font-size:18px;max-width:62ch;margin-bottom:16px}.so b{font-weight:700}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 40px}
+.g>.full{grid-column:1/-1}
+.src{font-size:13px;color:var(--mute);margin-top:4px}
+.lim{margin-top:24px;color:var(--mute);font-size:14px;max-width:74ch}
+h2+div{margin-top:12px}.gap{margin-top:40px}
+@media(max-width:700px){summary{grid-template-columns:minmax(0,1fr) auto 12px}.spark{grid-row:2;grid-column:1}.n{grid-row:2;grid-column:2/4;text-align:right}.c{grid-column:1/3;grid-row:1;font-size:18px}.x{grid-row:1;grid-column:3}.n small{max-width:150px;margin-left:auto}.g{grid-template-columns:minmax(0,1fr)}}
+.b{display:grid;grid-template-columns:128px minmax(0,1fr) 92px;gap:4px 10px;align-items:center;font-size:14px;margin-top:8px}
+.b .t{position:relative;height:18px}.b .t u{position:absolute;top:3px;height:12px;border-radius:0 3px 3px 0}
+.b .v{text-align:right;font-variant-numeric:tabular-nums}
+.b.two .t{height:26px}.b.two .t u{height:10px;top:2px}.b.two .t u+u{top:14px}
+.h{display:grid;grid-template-columns:92px repeat(12,minmax(0,1fr)) 84px;gap:2px;align-items:center;font-size:14px}
+.h i{height:22px}.h .v{text-align:right;font-variant-numeric:tabular-nums}
+.sb{display:flex;gap:2px;height:28px;margin:6px 0 4px}.sb u{display:block}
+</style>
+<main class="list"><div class="w">
+<div class="top"><h2>The three that explain the rest</h2><button id="all" type="button">Open all</button></div>
+<div id="deep"></div>
+<h2 class="gap">Five quick ones</h2>
+<div id="quick"></div>
+</div></main>
+
+<style>.trust{padding:32px 0 48px;color:var(--mute);font-size:15px}.trust ul{padding-left:18px;max-width:78ch;margin:8px 0}.trust li{margin-bottom:6px}.trust h2{color:var(--ink);margin-bottom:8px}
+.k152{border-top: 1px solid var(--line); margin-top: 24px}
+.k153{max-width: 1120px; margin: 0 auto; padding: 32px 40px 48px; box-sizing: border-box; display: flex; justify-content: space-between; gap: 20px 40px; flex-wrap: wrap; align-items: flex-start}
+.k154{display: flex; flex-direction: column; gap: 8px; flex: 1 1 320px; min-width: 0}
+.k155{margin: 0; font-size: 14px; line-height: 1.6; color: var(--mute)}
+.k156{display: flex; flex-direction: column; gap: 8px; flex: 1 1 280px; min-width: 0}
+.k157{font-family: 'Schibsted Grotesk', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--mute)}
+.k158{font-size: 15px; line-height: 1.5; color: var(--ink); text-decoration-color: var(--mute); text-underline-offset: 3px}
+.k159{font-size: 15px; line-height: 1.5; color: var(--ink2)}
+@media(max-width:760px){.k153{padding:32px 20px 48px}}</style>
+<section class="w"><div class="trust">
+<h2>How far to trust this</h2>
+<ul>
+<li>One marketplace, not the whole market. OpenRouter says so itself, and its users can switch models easily, which probably makes swings larger here than elsewhere.</li>
+<li>"Agent" describes how an access key behaves, not who is behind it. A person may be supervising.</li>
+<li>Price and paid use figures leave out free models, customers using their own model accounts, resellers and OpenRouter's internal use.</li>
+<li>The price breakdown runs to the week of Nov 9 (down 81%). The price line runs two weeks longer (down 84%).</li>
+<li>The report's headline also says spending rose 9 times year over year. Its data file has no series behind that figure, so this page uses the January to November measure, 8.4 times, which can be checked.</li>
+<li>The "So what" lines are my own read, not OpenRouter's findings. Figures marked "calculated" are worked out from its data.</li>
+</ul>
+<p>Data: <a href="https://openrouter.ai/state-of-ai/2026">OpenRouter, State of AI 2026</a>, by Peter Walker, December 2026, covering Dec 2025 to Nov 2026. Charts redrawn from its <a href="https://openrouter.ai/state-of-ai-2026.json">public data file</a>.</p>
+</div></section>
+<footer class="k152"><div class="k153"><div class="k154"><a class="brand" href="https://github.com/Veritas-Research/investment-research">Veritas Research</a><p class="k155">Charts redrawn from OpenRouter’s public data. Last updated 26 December 2026. Version 1.0. License: CC BY 4.0 for my own text and layout.</p></div><div class="k156"><span class="k157">Related</span><a class="k158" href="https://veritas-research.github.io/investment-research/research-notes/the-compute-question/part-2-update/">The Compute Question, Part 2: end of year update</a><a class="k158" href="https://github.com/Veritas-Research/investment-research/tree/main/research-notes">All research notes</a></div></div></footer>
+
+<script>{
+const N=s=>s.split(',').map(Number),SKY='var(--c1)',PINK='var(--c2)',WH='var(--c3)',DIM='var(--dim)';
+const wk=(d,n)=>Array.from({length:n},(_,i)=>{const t=new Date(d+'T12:00:00');t.setDate(t.getDate()+7*i);return t});
+const mo=(y,m,n)=>Array.from({length:n},(_,i)=>new Date(y,m+i,1,12));
+const W=wk('2025-12-01',52),W1=wk('2026-01-05',47),M=mo(2025,11,12),M13=mo(2025,10,13);
+const MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const D={
+tok:N('1,1.163,1.19,1.493,1.603,1.836,2.024,2.239,2.357,2.464,2.575,3.139,3.098,3.268,3.412,3.551,3.521,3.78,4.06,4.591,4.753,5.185,6.011,6.588,6.019,6.57,6.849,7.202,7.852,8.677,10.9,12.4,13.2,16.39,19.07,20.31,20.96,22.54,23.11,30.74,28.45,34.01,38.29,39.89,39.09,44.38,52.08'),
+spd:N('1,1.215,1.162,1.308,1.343,1.6,1.751,2.017,2.138,2.138,2.161,2.319,2.211,2.722,2.832,2.995,2.894,2.943,3.135,3.591,3.831,3.551,4.105,4.326,4.185,4.409,4.261,4.658,4.744,4.689,4.704,4.991,5.248,5.481,6.182,6.446,7.244,6.595,6.968,8.197,7.536,7.796,7.624,7.533,7.555,7.598,8.444'),
+pr:N('0.8799,0.9196,0.8589,0.7707,0.737,0.7665,0.7613,0.7923,0.7981,0.7635,0.7386,0.6499,0.628,0.7328,0.7305,0.7421,0.7233,0.685,0.6794,0.6883,0.7093,0.6026,0.6009,0.5777,0.6118,0.5905,0.5473,0.5691,0.5316,0.4755,0.3796,0.3543,0.3497,0.2943,0.2853,0.2793,0.3041,0.2574,0.2653,0.2346,0.2331,0.2017,0.1752,0.1662,0.1701,0.1506,0.1427'),
+po:N('0.2737,0.2955,0.2704,0.2792,0.2457,0.2354,0.2548,0.252,0.2602,0.2587,0.245,0.249,0.2468,0.2766,0.2728,0.2713,0.2648,0.2618,0.2425,0.2189,0.223,0.1947,0.1828,0.2187,0.2259,0.2165,0.2002,0.2027,0.2261,0.2227,0.1791,0.1749,0.1621,0.1434,0.1368,0.1409,0.1208,0.1018,0.1023,0.09334,0.09844,0.08079,0.07197,0.07554,0.06776,0.06156,0.05687'),
+pc:N('1.192,1.197,1.159,1.074,1.048,1.106,1.123,1.178,1.14,1.073,1.01,0.8473,0.82,1.014,1.021,1.067,1.101,1.061,1.136,1.19,1.233,1.158,1.187,1.192,1.229,1.224,1.214,1.25,1.126,0.9346,0.6701,0.6304,0.6686,0.5728,0.5505,0.4819,0.7591,0.6762,0.6247,0.5703,0.5399,0.494,0.4389,0.4621,0.485,0.4654,0.5'),
+ag:N('0.9013,0.9866,1.092,0.9611,1.086,1.445,1.528,1.624,2.442,3.745,5.12,6.17,6.247,6.669,8.573,10.1,12.43,17.49,11.34,10.04,11.46,13.28,13.18,12.49,13.41,15.24,18.8,24.16,26.32,24.6,23.68,28.48,34.19,26.55,27.52,34.99,42.23,61.46,79.73,74.41,76.87,80.02,95.68,116.6,113.1,98.41,130.9,131.2,140.4,138.6,166.6,202.8'),
+hu:N('2.794,2.689,2.837,2.857,2.828,2.918,3.543,3.337,3.398,3.508,3.963,4.124,4.25,4.888,5.072,5.025,5.194,5.294,5.295,5.405,5.896,5.689,6.175,6.4,6.665,6.908,7.257,7.517,7.227,7.122,7.17,7.385,7.765,8.405,9.933,9.264,9.855,10.07,11.38,11.5,12.17,12.63,15.15,17.32,16.62,17.43,20.55,21.76,21.18,21.85,21.93,24.4'),
+mx:N('1.608,1.45,1.406,1.357,1.277,1.633,2.095,1.961,1.98,1.904,2.107,2.228,2.675,2.636,2.837,3.148,3.556,3.416,3.731,3.701,3.504,3.838,4.426,4.671,5.04,5.241,4.642,5.981,5.873,5.625,6,5.459,6.727,7.095,7.154,10.11,10.31,9.972,11.43,11.33,11.35,11.91,13.94,15.93,18.68,19.35,19.94,20.92,21.81,21.53,22.65,23.12'),
+all:N('5.391,5.229,5.404,5.246,5.251,6.083,7.24,7.021,7.905,9.234,11.32,12.66,13.3,14.32,16.62,18.45,21.35,26.38,20.56,19.34,21.1,23.04,24.04,23.82,25.37,27.65,31.12,38.05,39.77,37.74,37.35,41.77,49.15,42.67,45.47,54.88,62.89,82.09,103.1,97.92,101.1,105.2,125.5,150.7,149.2,136,172.2,174.7,184.3,182.9,212,251.2'),
+st:N('19,24.4,45.8,54.4,57.9,54.7,64.6,66.2,72.2,76.8,75.7,78.5'),ss:N('20.1,26.2,42,42.2,46.7,48.2,57.3,56.8,48.1,53.4,54.8,54.3'),sr:N('3.2,4.1,7.8,10.3,11.1,12.1,16.3,17.5,18.7,21.1,18.1,21.46'),
+za:N('33.2,33.4,45.9,47.9,48.3,48,55.3,62.2,77.4,82,85.3,89.4'),zh:N('2.64,2.72,2.87,3.01,2.93,3.13,3.17,3.25,3.37,3.41,3.15,3.34'),
+ca:N('54.6,56.6,60.3,60.7,60.8,61.6,60.4,65.8,68.1,68.2,70,66.4,60.6,61.1,57.4,62.8,72.2,48.2,55.6,66.9,68.1,69.9,71.1,69.8,72.3,73,76.3,76,76.7,79.4,79.5,83.1,85.3,84.9,84.5,86.1,86.1,87,88.4,88.4,88.5,87.8,89.6,90.9,89.9,90.3,91.3,91.3,89.7,91.4,93.2,93.4'),
+ch:N('19.7,17.8,19.4,20.2,18.3,16.8,20.2,17.4,18.9,19.2,18.6,16.6,16.9,15.2,17.8,21.8,21.9,20.9,19.4,21.2,22.3,22.8,22.6,23.3,27.6,29.5,28,28.4,28.3,25.8,26.1,24.4,26,27.1,29.3,34.2,32.5,31.9,32.3,31.6,32.1,33.5,28.8,30,26.1,26.3,31.4,32.6,28.2,26.8,25.9,28.3'),
+ot:N('30.5,36.6,38.3,43.9,44.1,39.4,35.8,40,39.3,44.8,48.4,51.6,49.5,47.8,46.9,43,40.3,30.9,41.7,40.6,46.1,54.8,53.3,49.1,49.3,49.1,55.3,57,58.5,54.2,58.9,65.4,68.6,66.5,67.4,63.7,63.3,68.8,69.3,65.8,60.6,69.2,68.5,66.6,70.2,68.7,71.7,69.7,73.2,72.5,74.6,78.1'),
+os:N('9.1,10.2,9.5,10,10.4,8.4,6.6,9.2,12.2,11.3,11,12.8,12,11.1,10.9,10.1,11.2,11.6,12.7,12.5,12.9,14.3,15,14.4,14.1,13,14.9,13.8,18.2,16.6,17,16.7,15.4,22.8,29.4,26.3,23,26.2,30.1,29.4,28,26.7,26.9,25.4,26.8,27.9,26.9,27.9,31.5,27.9,28.7,29.4'),
+an:N('64.4,63,62.2,62.9,63,68,74,75.6,74.6,71.7,68.2,65,64.4,58.6,55.6,56.7,57.8,61.4,61.2,61.9,63.1,63.1,63.4,60.9,59.8,61.8,63.4,67.5,67.5,66.4,65.7,63.5,64.2,58.7,50.2,41.1,36.8,34.5,35.1,35.9,29.7,26.2,25.7,25.4,28.2,33,36.8,38.6,38.8,38.9,36.4,34.2'),
+oa:N('9.8,11.8,15.3,15,16.4,14.4,9.8,8.6,8.8,9.9,12.2,15.5,17,23.6,25.8,24.5,23,17.2,14.9,13,11.7,11.6,13.1,15.3,16.6,16.4,15.2,13,12.3,12.6,12.9,13.1,12.3,13.1,13.1,13.6,13.2,12.9,12.7,13.6,18.1,24,25.7,28.4,25.9,20.1,18,15.3,15.1,14.3,14.5,12.9'),
+c3:N('4,3.3,3,3,2.8,2.8,2.6,3.2,4.8,6,7.2,8,7.3,6.7,6.9,6.3,6.7,8.2,9.9,11.8,12.7,13.5,13.4,13,12.4,11.1,10.6,10.6,13,14.5,15.9,17.8,17.7,21.6,28.3,32.9,35.6,36.5,34.7,34.1,34.9,34,33.2,32,32.7,32.7,32.2,33.1,33.7,34.3,34.7,34.6'),
+u3:N('52.3,46.8,43.5,58.4,61.6,60.5,60.1,69.3,60.3,66,77.2,81.6,84.5'),u1:N('23.1,25.7,12.4,34.1,36.4,26.7,29.9,18,24.3,32.9,44.4,43.2,30'),
+pw:N('9.5,9.7,10.7,10.1,10.2,11.5,12.8,15.6,20.1,23.8,28.2,38.2'),pa:N('3.3,3.2,3.3,3.1,3.4,3.6,3.8,4.2,4.2,4.4,4.3,4.4'),
+ms:N('15,16,16,16,15,14,15,16,18,20,19'),me:N('14,15,15,15,14,13,15,14,16,18,18')};
+const pct=v=>Math.round(v)+'%',usd=v=>'$'+v.toFixed(2),T=v=>(v<10?v.toFixed(1):Math.round(v))+'T',x=v=>(v<10?v.toFixed(1):Math.round(v))+'x',num=v=>v<10?v.toFixed(1):Math.round(v)+'',K=v=>(v<10?v.toFixed(1):Math.round(v))+'K';
+
+const charts=[];let uid=0;
+const line=(title,X,fmt,max,S,fig,o={})=>{const id='c'+uid++;charts.push({id,X,fmt,max,S,h:o.h||190,ticks:o.ticks||2,monthly:X.length<20});
+ return `<div class="${o.cls||''}">${title?`<h3>${title}</h3>`:''}<div class="key" id="${id}k"></div><svg id="${id}" height="${o.h||190}" role="img" aria-label="${(title||S[0].n)+'. '+S.map(s=>s.n+' from '+fmt(s.d[0])+' to '+fmt(s.d.at(-1))).join('; ')}"></svg>${fig?src(fig):''}</div>`};
+const src=f=>`<p class="src">Source: <a href="https://openrouter.ai/state-of-ai/2026#fig-${f}">Fig. ${f}</a></p>`;
+const s=(n,d,c,dash)=>({n,d,c,dash});
+const bars=(rows,max)=>rows.map(r=>`<div class="b"><span>${r[0]}</span><span class="t"><u style="left:0;width:${r[1]/max*100}%;background:${r[3]||SKY}"></u></span><span class="v">${r[2]}</span></div>`).join('');
+const two=(rows,max,f)=>rows.map(r=>`<div class="b two"><span>${r[0]}</span><span class="t"><u style="left:0;width:${r[1]/max*100}%;background:${DIM}"></u><u style="left:0;width:${r[2]/max*100}%;background:${r[2]>r[1]?PINK:SKY}"></u></span><span class="v">${f(r)}</span></div>`).join('');
+const kk=a=>`<div class="key">${a.map(([n,c])=>`<span><i style="border-color:${c}"></i>${n}</span>`).join('')}</div>`;
+
+const heat=[['NVIDIA','3,11,46,88,88,88,91,94,95,95,96,95'],['Moonshot','19,61,91,83,90,87,82,80,81,72,84,93'],['DeepSeek','6,5,10,11,16,52,52,57,69,74,80,85'],['Xiaomi','11,16,41,89,92,89,94,96,95,93,93,83'],['Z.ai','16,39,61,36,55,43,70,82,84,85,77,80'],['Anthropic','46,51,65,67,72,67,82,81,79,80,80,77'],['xAI','34,32,12,11,10,13,31,65,66,74,76,74'],['OpenAI','15,19,23,30,35,40,44,44,71,78,65,61'],['Qwen','6,8,24,40,77,36,45,43,45,50,44,52'],['Google','12,19,28,30,28,24,24,21,21,34,31,42']].map(([n,v])=>{const a=N(v);return `<div class="h"><span>${n}</span>${a.map((q,i)=>`<i title="${MN[(11+i)%12]}: ${q}%" style="background:color-mix(in srgb,${SKY} ${q}%,var(--soft))"></i>`).join('')}<span class="v">${a[0]}→${a[11]}%</span></div>`}).join('');
+
+let run=100;const wf=[['Reusing text already read (caching)',-33.4],['Moving to open models',-28.3],['More reading, less writing',-16.1],['Newer models',-3.4],['Same model, lower list price',1],['Fees and discounts',-.5]].map(([n,v])=>{const a=run;run+=v;const l=Math.min(a,run);return `<div class="b"><span>${n}</span><span class="t"><u style="left:${l}%;width:${Math.max(Math.abs(v),.6)}%;background:${v>0?PINK:SKY};border-radius:0"></u></span><span class="v">${v>0?'+':'−'}${Math.abs(v)} pts</span></div>`}).join('');
+const full=(n,p,t,c)=>`<div class="b"><span>${n}</span><span class="t"><u style="left:0;width:${p}%;background:${c}"></u></span><span class="v">${t}</span></div>`;
+const suc=[['Haiku 4.5 → 5.5',1.085,.1646],['GPT-5 mini → GPT-6 Luna',.3311,.1061],['DeepSeek V3.2 → V4.1 Flash 1017',.2541,.1594],['Sonnet 4.5 → 5.5',3.254,2.139],['Opus 4.5 → 5.5',5.423,4.324],['Gemini 3 Pro → 4 Argon',2.329,1.874],['GPT-5.2 → 6.1 Sol',2.317,2.086],['MiniMax M2.1 → M3',.3184,.3319],['GLM 4.7 → 5.3',.5501,.7489],['Gemini 3 Flash → 3.8 Flash',.5822,.801],['Kimi K2 → K3.1 Pro',.695,1.909]].map(([n,a,b])=>{const c=Math.round((b/a-1)*100);return `<div class="b"><span>${n}</span><span class="t"><u style="${c<0?`right:50%;width:${-c/2}%`:`left:50%;width:${Math.min(c,100)/2}%`};background:${c<0?SKY:PINK};border-radius:0"></u></span><span class="v">${c>0?'+':'−'}${Math.abs(c)}%</span></div>`}).join('');
+const split=(n,a)=>{const t=a[0]+a[1]+a[2],c=[SKY,PINK,DIM];return `<h3>${n}, ${t.toLocaleString('en')} accounts</h3><div class="sb">${a.map((v,i)=>`<u style="width:${v/t*100}%;background:${c[i]}"></u>`).join('')}</div><div class="key">${['More use, more spend','More use, same or less spend','Less use'].map((l,i)=>`<span><i style="border-color:${c[i]}"></i>${l} <b>${pct(a[i]/t*100)}</b></span>`).join('')}</div>`};
+const li=a=>`<ul>${a.map(q=>`<li>${q}</li>`).join('')}</ul>`;
+
+const F=[
+{id:'agents',c:'Software agents now do most of the talking to AI',sp:D.st,a:'19%',b:'79%',l:'Agent share of tokens, Dec to Nov',so:'Budget for AI by task, not by person. One agent request reads about as much as 24 human ones.',
+f:['Agents passed people in the week of Feb 2, and by late November used 8.3 times as many tokens (a token is a chunk of text, roughly a short word).','They are 79% of tokens but only 21% of requests: fewer calls, each far bigger.','In October agents averaged 112 turns per conversation, against 6 for a person, and they used a tool in about 80% of requests.','Their bill stays manageable because over 90% of what they read is reused text, which costs a lot less than reading it for the first time.'],
+h:()=>`<div class="g">${line('Tokens per week, trillions',W,T,210,[s('Agents',D.ag,PINK),s('People',D.hu,SKY),s('Mixed',D.mx,WH,'2 5')],'III.1',{cls:'full',h:240})}${line('Agent share of tokens, spend and requests',M,pct,100,[s('Tokens',D.st,PINK),s('Spend',D.ss,SKY),s('Requests',D.sr,WH,'2 5')],'III.3')}${line('Text sent per request, thousands of tokens',M,K,100,[s('Agents',D.za,PINK),s('People',D.zh,SKY)],'III.4')}${line('Share of input reused from cache',W,pct,100,[s('Agents',D.ca,PINK),s('People',D.ch,SKY)],'III.5')}<div><h3>Agent share of each lab's tokens, Dec to Nov</h3><p class="src" style="margin:4px 0 8px">Stronger colour means more agent use. One square per month.</p>${heat}${src('III.7')}</div></div>`,
+lim:'OpenRouter sorts keys using seven behaviour signals, such as tool use and the gap between requests. Keys that fall in between are "mixed".'},
+{id:'open',c:'Open models won the volume, not the money',sp:D.ot,a:'31%',b:'78%',l:'Open model share of tokens, Dec 1 to Nov 23 weeks',so:'The pattern is a split by job: cheap open models for bulk work, closed ones where a mistake costs more.',
+f:['Open models (ones anyone can host) carry 78% of tokens but 29% of spend.','Since January, open model tokens grew 123 times and closed ones 15 times. Spend grew 26 times and 6 times.','Seven of the top ten open model labs are Chinese. They hold 87% of recent open model tokens.','Open is not always cheap: Kimi K3 averaged $0.66 per million tokens in October, more than GPT-6.1 Sol at $0.53.','Moonshot shows it best: 3% of open model tokens and 24% of the spend in the eight weeks to mid November.'],
+h:()=>`<div class="g">${line('Open model share, week by week',W,pct,100,[s('Tokens',D.ot,PINK),s('Spend',D.os,SKY)],'IV.1',{cls:'full',h:240})}<div><h3>Who leads among open models</h3>${kk([['Share of tokens',DIM],['Share of spend, higher than tokens',PINK],['Share of spend, lower',SKY]])}${two([['DeepSeek',55,32.3],['Z.ai',17.6,30.3],['NVIDIA',7.3,.5],['Xiaomi',4.8,1.9],['Moonshot',3.3,23.7],['MiniMax',3.2,.8],['Qwen',1.9,3.9],['Tencent',1.7,1.9]],55,r=>num(r[1])+' / '+num(r[2])+'%')}<p class="src">Weeks of Sep 21 to Nov 9. Numbers read tokens / spend.</p>${src('IV.2')}</div>${line('Price per million tokens',W1,usd,1.4,[s('Closed',D.pc,SKY),s('Open',D.po,PINK)],'V.1')}</div>`,
+lim:'Shares leave out unreleased test models that labs run under code names.'},
+{id:'price',c:'AI got 84% cheaper, mostly from how it is used',sp:D.pr,a:'$0.88',b:'$0.14',l:'Price per million paid tokens, Jan 5 to Nov 23 weeks',so:'Waiting for the next model to cut your bill is the weakest lever. Reusing context and picking the right model for each job did nearly all of it.',
+f:['Three habits explain almost the whole drop: reusing text already read, moving to open models, and work that reads far more than it writes.','Newer models contributed about 3 points. List price cuts on the same model contributed nothing.','Agent traffic fell from $1.00 to $0.12 per million. Human traffic only halved, from $0.82 to $0.41.','Spending stayed roughly flat from early October to mid November while tokens kept climbing, and only passed its October level in the last week of November.'],
+h:()=>`<div class="g">${line('Average price per million paid tokens',W1,usd,1,[s('All models',D.pr,PINK)],'V.1',{cls:'full',h:220})}<div><h3>What drove the drop, in points of the Jan 5 price</h3>${full('Week of Jan 5',100,'$0.88',DIM)}${wf}${full('Week of Nov 9',19.4,'$0.17',DIM)}${src('V.2')}</div><div><h3>New version against the one it replaced</h3><p class="src">List price change, at January's usage mix. Kimi's bar is cut off at +100%.</p>${suc}${src('V.6')}</div><div class="full"><h3>People and agents got cheaper for different reasons</h3>${kk([['Agents',PINK],['People',SKY]])}<div class="g"><div>${bars([['Open models',33.6,'34 pts',PINK],['Caching',31.5,'32 pts',PINK],['Newer models',18.2,'18 pts',PINK]],40)}</div><div>${bars([['Newer models',23.6,'24 pts',SKY],['Open models',13.9,'14 pts',SKY],['Caching',8.8,'9 pts',SKY]],40)}</div></div>${src('V.8')}</div></div>`,
+lim:'The breakdown averages each cause over every possible order, so treat the points as good estimates. It runs to Nov 9, where the drop was 81%.'}];
+
+const Qk=[
+{id:'usage',c:'Usage grew 25 times in a year',sp:D.all,a:'127T',b:'3,130T',l:'Tokens per year, year to Nov 2025 and Nov 2026',so:'Planning from last quarter\'s usage will undershoot.',
+f:['Nearly half of the year\'s tokens came in its last eight full weeks.','Requests grew about 7 times, so most of the growth is bigger requests, not more of them.'],
+h:()=>line('All tokens per week, trillions',W,T,260,[s('Tokens',D.all,PINK)],'II.1',{h:200})},
+{id:'coding',c:'Claude still leads coding spend, by much less',sp:D.an,a:'76%',b:'34%',l:'Anthropic share of coding spend, January peak to Nov 23',so:'No coding tool looks safe as a default for more than a quarter or two.',
+f:['OpenAI edged ahead in late September, 28% to 25%, before Anthropic recovered to 39%.','DeepSeek, Moonshot and Z.ai together went from 4% to 35%, level with Anthropic by the last week (calculated).'],
+h:()=>line('Share of coding spend, four week average',W,pct,80,[s('Anthropic',D.an,SKY),s('DeepSeek, Moonshot, Z.ai',D.c3,PINK),s('OpenAI',D.oa,WH,'2 5')],'IV.7',{h:220})},
+{id:'turnover',c:'Models go stale in about three months',sp:D.u3,a:'52%',b:'85%',l:'Tokens on models under three months old, Nov to Nov',so:'Build so that swapping a model is a settings change, not a project.',
+f:['In October 43% of tokens went to models less than a month old. That eased to 30% in November.','Of accounts that first tried a lab between December and April, no lab had more than 41% as many active in month six as in month one.'],
+h:()=>line('Share of tokens by model age',M13,pct,100,[s('Under three months',D.u3,PINK),s('Under one month',D.u1,SKY)],'IV.10',{h:200})},
+{id:'sellers',c:'Popular open models have dozens of sellers',sp:D.pw,a:'9',b:'38',l:'Companies serving the open model behind a typical token, Dec to Nov',so:'Once the model is chosen, who serves it is a separate price decision.',
+f:['DeepSeek V4.1 Flash 1017 had 50 providers in November, with a 17 times gap between cheapest and dearest.','The average open model has only about 4. The crowd forms around the busiest ones.'],
+h:()=>line('Providers per open model',M,num,42,[s('Weighted by use',D.pw,PINK),s('Average model',D.pa,SKY)],'VI.1',{h:200})},
+{id:'companies',c:'Companies use more AI without always paying more',sp:D.me,a:'14',b:'18',l:'Models used by the heaviest tenth of enterprises, Jan to Nov',so:'Most teams still have one main model. The variety is at the heavy end.',
+f:['The middle enterprise uses 3 models and the middle startup 4, about the same as January.','About 60% of organizations send most of their use to one main model.','Spending limits work: 95% of keys with a limit stayed under 80% of it in October.'],
+h:()=>`<div class="g"><div>${split('Enterprises',[1074,488,1172])}<br>${split('Startups',[1608,829,2238])}<p class="src">June against November, accounts spending in both months.</p>${src('VII.2')}</div>${line('Models per month, heaviest tenth of accounts',mo(2026,0,11),num,22,[s('Startups',D.ms,PINK),s('Enterprises',D.me,SKY)],'VII.1')}</div>`}];
+
+const spark=d=>{const m=Math.max(...d)*1.05,p=d.map((v,i)=>`${(i/(d.length-1)*100).toFixed(1)},${(40-v/m*38).toFixed(1)}`).join(' ');return `<svg class="spark" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,40 ${p} 100,40" fill="${SKY}" opacity=".16"/><polyline points="${p}" fill="none" stroke="${SKY}" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`};
+const row=q=>`<details id="${q.id}"><summary><span class="c">${q.c}</span>${spark(q.sp)}<span class="n"><s>${q.a} →</s> ${q.b}<small>${q.l}</small></span><span class="x" aria-hidden="true"></span></summary><div class="body"><p class="so"><b>So what:</b> ${q.so}</p>${li(q.f)}${q.h()}${q.lim?`<p class="lim">${q.lim}</p>`:''}</div></details>`;
+
+const $=i=>document.getElementById(i);
+$('hero').innerHTML=line('',W1,x,54,[s('Tokens used',D.tok,PINK),s('Money spent',D.spd,SKY)],'',{h:270,ticks:3})+`<p class="src">Paid use, week of Jan 5 = 1x, through the week of Nov 23. <a href="https://openrouter.ai/state-of-ai/2026#fig-V.11">Fig. V.11</a>. Drag across any chart to read a week.</p>`;
+$('deep').innerHTML=F.map(row).join('');$('quick').innerHTML=Qk.map(row).join('');
+
+const key=(c,i)=>{const d=c.X[i];$(c.id+'k').innerHTML=c.S.map(q=>`<span><i style="border-color:${q.c};border-top-style:${q.dash?'dotted':'solid'}"></i>${q.n} <b>${c.fmt(q.d[i])}</b></span>`).join('')+`<span>${c.monthly?MN[d.getMonth()]+' '+d.getFullYear():'week of '+MN[d.getMonth()]+' '+d.getDate()}</span>`};
+const draw=c=>{const e=$(c.id),w=e.clientWidth;if(!w)return;const h=c.h,L=46,R=8,B=24,A=8,n=c.X.length,X=i=>L+i/(n-1)*(w-L-R),Y=v=>h-B-v/c.max*(h-B-A);
+ let o='';const step=nice(c.max/c.ticks);for(let t=0;t*step<=c.max;t++){const v=t*step;o+=`<line x1="${L}" x2="${w-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L-8}" y="${Y(v)+4}" text-anchor="end">${v?c.fmt(v).replace(/\.0(?!\d)/,''):'0'}</text>`}
+ let lm=-1,lx=-99;c.X.forEach((d,i)=>{const m=d.getMonth();if(m!==lm&&X(i)-lx>(w<420?58:70)&&X(i)<w-24&&(i>0||c.monthly||d.getDate()<8)){o+=`<text x="${X(i)}" y="${h-4}" text-anchor="${i?'middle':'start'}">${MN[m]}</text>`;lx=X(i)}lm=m});
+ c.S.forEach(q=>o+=`<polyline points="${q.d.map((v,i)=>X(i).toFixed(1)+','+Y(v).toFixed(1)).join(' ')}" fill="none" stroke="${q.c}" stroke-width="2.5" stroke-linejoin="round" ${q.dash?`stroke-dasharray="${q.dash}" stroke-linecap="round"`:''}/>`);
+ e.innerHTML=o+'<g></g>';const g=e.lastChild;
+ const at=i=>{key(c,i);g.innerHTML=`<line x1="${X(i)}" x2="${X(i)}" y1="${A}" y2="${h-B}" stroke="var(--mute)" opacity=".6"/>`+c.S.map(q=>`<circle cx="${X(i)}" cy="${Y(q.d[i])}" r="4.5" fill="${q.c}" stroke="var(--panel)" stroke-width="2"/>`).join('')};
+ const off=()=>{at(n-1);g.firstChild.remove()};off();
+ e.onpointermove=e.onpointerdown=v=>at(Math.max(0,Math.min(n-1,Math.round((v.clientX-e.getBoundingClientRect().left-L)/(w-L-R)*(n-1)))));e.onpointerleave=off};
+function nice(v){const p=10**Math.floor(Math.log10(v)),r=v/p;return (r>=5?5:r>=2.5?2.5:r>=2?2:1)*p}
+const ro=new ResizeObserver(a=>a.forEach(q=>{const c=charts.find(k=>k.id===q.target.id);if(c&&c.w!==q.target.clientWidth){c.w=q.target.clientWidth;draw(c)}}));
+charts.forEach(c=>{key(c,c.X.length-1);ro.observe($(c.id))});
+const ds=[...document.querySelectorAll('details')],btn=$('all'),lab=()=>btn.textContent=ds.every(d=>d.open)?'Close all':'Open all';
+btn.onclick=()=>{const o=!ds.every(d=>d.open);ds.forEach(d=>d.open=o)};ds.forEach(d=>d.addEventListener('toggle',lab));
+const go=()=>{const d=$(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}};addEventListener('hashchange',go);go();
+}</script>
+<script>(function(){var sw=document.getElementById("themeSw"),root=document.documentElement,mq=window.matchMedia?matchMedia("(prefers-color-scheme: dark)"):null;
+function isDark(){var a=root.getAttribute("data-theme");return a?a==="dark":!!(mq&&mq.matches);}
+function sync(){sw.setAttribute("aria-checked",isDark()?"true":"false");}
+sw.addEventListener("click",function(){var d=!isDark();root.setAttribute("data-theme",d?"dark":"light");try{localStorage.setItem("vr-theme",d?"dark":"light")}catch(e){}sync();});
+if(mq&&mq.addEventListener)mq.addEventListener("change",sync);sync();})();</script>
+</body></html>

@@ -45,6 +45,7 @@ Broader and more exploratory than a thesis. Market commentary, or one idea taken
 | December 9, 2026 | [NVIDIA After the 10-Q: What the filing changed, and what a smaller NVIDIA is worth](https://veritas-research.github.io/investment-research/research-notes/nvidia-after-the-10q/) | Market note, follow up | Interactive page |
 | December 10, 2026 | [Is There a Floor? What the S&P 500 is worth after a 10% drop](https://veritas-research.github.io/investment-research/research-notes/sp500-fundamentals-floor/) | Market note | Interactive page |
 | December 26, 2026 | [The Compute Question, Part 2: end of year update](https://veritas-research.github.io/investment-research/research-notes/the-compute-question/part-2-update/) | Concept exploration, follow up | Interactive page |
+| December 26, 2026 | [State of AI 2026: a visual map of OpenRouter's report](https://veritas-research.github.io/investment-research/research-notes/state-of-ai-2026-map/) | Concept exploration | Interactive page |
 
 EROI is Energy Return on Investment.
 
