@@ -11,7 +11,7 @@ Independent, timestamped investment research by Mark A. I write about AI infrast
 
 If you only read one thing, read **The Memory Play** series in order. It shows how I work: a thesis in January, a validation in March, and an honest retrospective after a +110% move in May.
 
-If you want the newest work, start with [**Is There a Floor?**](https://veritas-research.github.io/investment-research/research-notes/sp500-fundamentals-floor/), an interactive page on what the S&P 500 is worth after a 10% drop. For AI infrastructure, start with [**The Compute Question, Part 1**](https://veritas-research.github.io/investment-research/research-notes/the-compute-question/part-1/), on what "cheaper" actually means when people say Chinese AI models are cheaper.
+If you want the newest work, start with [**The Compute Question, Part 2: end of year update**](https://veritas-research.github.io/investment-research/research-notes/the-compute-question/part-2-update/), on why a 2028 compute shortage now looks less likely. To read the series in order, start with [**Part 1**](https://veritas-research.github.io/investment-research/research-notes/the-compute-question/part-1/), on what "cheaper" actually means when people say Chinese AI models are cheaper.
 
 ---
 
@@ -44,6 +44,7 @@ Broader and more exploratory than a thesis. Market commentary, or one idea taken
 | November 21, 2026 | [NVIDIA at $125: Is the business still solid, and is the stock undervalued?](https://veritas-research.github.io/investment-research/research-notes/nvidia-at-125/) | Market note | Interactive page |
 | December 9, 2026 | [NVIDIA After the 10-Q: What the filing changed, and what a smaller NVIDIA is worth](https://veritas-research.github.io/investment-research/research-notes/nvidia-after-the-10q/) | Market note, follow up | Interactive page |
 | December 10, 2026 | [Is There a Floor? What the S&P 500 is worth after a 10% drop](https://veritas-research.github.io/investment-research/research-notes/sp500-fundamentals-floor/) | Market note | Interactive page |
+| December 26, 2026 | [The Compute Question, Part 2: end of year update](https://veritas-research.github.io/investment-research/research-notes/the-compute-question/part-2-update/) | Concept exploration, follow up | Interactive page |
 
 EROI is Energy Return on Investment.
 

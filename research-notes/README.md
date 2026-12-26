@@ -19,6 +19,7 @@ This is where I think out loud. Some notes are market commentary on whole sector
 | November 21, 2026 | [NVIDIA at $125: Is the business still solid, and is the stock undervalued?](https://veritas-research.github.io/investment-research/research-notes/nvidia-at-125/) | Market note | Interactive page |
 | December 9, 2026 | [NVIDIA After the 10-Q: What the filing changed, and what a smaller NVIDIA is worth](https://veritas-research.github.io/investment-research/research-notes/nvidia-after-the-10q/) | Market note, follow up | Interactive page |
 | December 10, 2026 | [Is There a Floor? What the S&P 500 is worth after a 10% drop](https://veritas-research.github.io/investment-research/research-notes/sp500-fundamentals-floor/) | Market note | Interactive page |
+| December 26, 2026 | [The Compute Question, Part 2: end of year update](https://veritas-research.github.io/investment-research/research-notes/the-compute-question/part-2-update/) | Concept exploration, follow up | Interactive page |
 
 EROI is Energy Return on Investment.
 
