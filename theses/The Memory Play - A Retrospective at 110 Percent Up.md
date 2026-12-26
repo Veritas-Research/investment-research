@@ -1,6 +1,6 @@
 **Date:** May 11, 2026  
 **Author:** Mark A  
-**Series:** Follow-up to [The Memory Play: Thesis Validated](https://github.com/Veritas-Research/investment-research/tree/main/theses) (March 26, 2026)
+**Series:** Follow-up to [The Memory Play: Thesis Validated](https://github.com/Veritas-Research/investment-research/blob/main/theses/The%20Memory%20Play%20-%20Thesis%20Validated%20-%20The%20Street%20Finally%20Sees%20What%20the%20Data%20Already%20Showed.md) (March 26, 2026)
 
 ---
 
@@ -576,8 +576,8 @@ The next follow-up to this memo will be published at the end of June 2026, after
 
 ### Previous Thesis
 
-- Veritas Research, "The Memory Play: Why AI's Future Runs on HBM, Not Hype," January 24, 2026. [GitHub](https://github.com/Veritas-Research/investment-research/tree/main/theses)
-- Veritas Research, "The Memory Play: Thesis Validated," March 26, 2026. [GitHub](https://github.com/Veritas-Research/investment-research/tree/main/theses)
+- Veritas Research, "The Memory Play: Why AI's Future Runs on HBM, Not Hype," January 24, 2026. [GitHub](https://github.com/Veritas-Research/investment-research/blob/main/theses/The%20Memory%20Play%20-%20Why%20AI's%20Future%20Runs%20on%20HBM%2C%20Not%20Hype.md)
+- Veritas Research, "The Memory Play: Thesis Validated," March 26, 2026. [GitHub](https://github.com/Veritas-Research/investment-research/blob/main/theses/The%20Memory%20Play%20-%20Thesis%20Validated%20-%20The%20Street%20Finally%20Sees%20What%20the%20Data%20Already%20Showed.md)
 
 ---
 

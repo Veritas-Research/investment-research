@@ -2,7 +2,7 @@
 
 Independent, timestamped investment research by Mark A. I write about AI infrastructure, the power and memory that AI runs on, cybersecurity, and defense technology. Every call is dated, every number is sourced, and the follow-ups stay up next to the originals, including the ones where I was wrong. That is the point of doing this in public.
 
-**Read on the web:** [veritas-research.github.io/investment-research](https://veritas-research.github.io/investment-research/research-notes/the-compute-question/part-1/) (interactive pages)
+**Read on the web:** [veritas-research.github.io/investment-research](https://veritas-research.github.io/investment-research/)
 **License:** [Creative Commons Attribution 4.0 (CC BY 4.0)](./LICENSE.md)
 
 ---
@@ -11,7 +11,7 @@ Independent, timestamped investment research by Mark A. I write about AI infrast
 
 If you only read one thing, read **The Memory Play** series in order. It shows how I work: a thesis in January, a validation in March, and an honest retrospective after a +110% move in May.
 
-If you want the newest work, start with **The Compute Question, Part 1**, an interactive page on what "cheaper" actually means when people say Chinese AI models are cheaper.
+If you want the newest work, start with [**Is There a Floor?**](https://veritas-research.github.io/investment-research/research-notes/sp500-fundamentals-floor/), an interactive page on what the S&P 500 is worth after a 10% drop. For AI infrastructure, start with [**The Compute Question, Part 1**](https://veritas-research.github.io/investment-research/research-notes/the-compute-question/part-1/), on what "cheaper" actually means when people say Chinese AI models are cheaper.
 
 ---
 
@@ -40,6 +40,7 @@ Broader and more exploratory than a thesis. Market commentary, or one idea taken
 | June 12, 2026 | [The System Cost of Renewables: EROI and China's Solar Tell](./research-notes/The%20System%20Cost%20of%20Renewables%20-%20EROI%20and%20China's%20Solar%20Tell.md) | Market note | Written note |
 | October 18, 2026 | [The Compute Question, Part 1: Chinese AI models are cheaper. But what does "cheaper" mean?](https://veritas-research.github.io/investment-research/research-notes/the-compute-question/part-1/) | Concept exploration | Interactive page |
 | October 25, 2026 | [The Compute Question, Part 2: how much compute do we have, and are we building too much or not enough?](https://veritas-research.github.io/investment-research/research-notes/the-compute-question/part-2/) | Concept exploration | Interactive page |
+| October 31, 2026 | [Google's Quiet Giant: Google fell 30% from its high. Is Search breaking, or is the market reading the wrong number?](https://veritas-research.github.io/investment-research/research-notes/google-quiet-giant/) | Market note | Interactive page |
 | November 21, 2026 | [NVIDIA at $125: Is the business still solid, and is the stock undervalued?](https://veritas-research.github.io/investment-research/research-notes/nvidia-at-125/) | Market note | Interactive page |
 | December 9, 2026 | [NVIDIA After the 10-Q: What the filing changed, and what a smaller NVIDIA is worth](https://veritas-research.github.io/investment-research/research-notes/nvidia-after-the-10q/) | Market note, follow up | Interactive page |
 | December 10, 2026 | [Is There a Floor? What the S&P 500 is worth after a 10% drop](https://veritas-research.github.io/investment-research/research-notes/sp500-fundamentals-floor/) | Market note | Interactive page |

@@ -60,7 +60,7 @@
 
 [Skip to Valuation and Estimates](#forward-estimates-and-valuation)
 
-[Skip to Scenario Analysis](#scenario-analysis-basebullbear)
+[Skip to Scenario Analysis](#scenario-analysis-base--bull--bear)
 
 [Skip to Risks](#what-could-prove-me-wrong)
 
@@ -713,9 +713,9 @@ Yahoo Finance, MarketWatch - Price data as of March 18, 2026 close.
 
 **Original Thesis:**
 
-Mark A, "2026 AI + Defense Cybersecurity Investment Thesis," January 24, 2026. [Veritas-Research GitHub](https://github.com/)
+Mark A, "2026 AI + Defense Cybersecurity Investment Thesis," January 24, 2026. [Veritas-Research GitHub](https://github.com/Veritas-Research/investment-research/blob/main/theses/2026%20AI%20%2B%20Defense%20Cybersecurity%20Investment%20Thesis.md)
 
-Mark A, "The Memory Play: Why AI's Future Runs on HBM, Not Hype," January 24, 2026. [Veritas-Research GitHub](https://github.com/)
+Mark A, "The Memory Play: Why AI's Future Runs on HBM, Not Hype," January 24, 2026. [Veritas-Research GitHub](https://github.com/Veritas-Research/investment-research/blob/main/theses/The%20Memory%20Play%20-%20Why%20AI's%20Future%20Runs%20on%20HBM%2C%20Not%20Hype.md)
 
 
 ---
